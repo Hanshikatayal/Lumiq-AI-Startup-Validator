@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lumiq | AI Startup Validator</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+
+<body>
+
+    <!-- ================= BACKGROUND ================= -->
+
+    <div class="background-blur blur1"></div>
+    <div class="background-blur blur2"></div>
+
+
+    <!-- ================= INTRO ================= -->
+
+    <div id="intro">
+
+        <div id="intro-logo">
+            <span id="typed-logo"></span>
+        </div>
+
+    </div>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+
+            <!-- LOGO -->
+
+            <div class="logo">
+
+                <span class="logo-icon">◉</span>
+
+                <span class="logo-text">
+                    Lumiq
+                </span>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="#">Home</a>
+                </li>
+
+                <li>
+                    <a href="#product-flow">Features</a>
+                </li>
+
+                <li>
+                    <a href="#">Pricing</a>
+                </li>
+
+                <li>
+                    <a href="#">About</a>
+                </li>
+
+            </ul>
+
+
+            <!-- NAV BUTTONS -->
+
+            <div class="nav-buttons">
+
+                <!-- THEME BUTTON -->
+
+                <button
+                    class="theme-toggle"
+                    id="themeToggle"
+                    type="button"
+                    aria-label="Toggle theme">
+
+                    <span id="themeIcon">☀</span>
+
+                    <span id="themeText">
+                        Light
+                    </span>
+
+                </button>
+
+
+                <button
+                    class="login-btn"
+                    onclick="window.location.href='login.html'">
+
+                    Login
+
+                </button>
+
+
+                <button
+                    class="register-btn"
+                    onclick="window.location.href='register.html'">
+
+                    Register
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+
+        <div class="hero-left">
+
+            <p class="tagline">
+                AI-Powered Startup Validation
+            </p>
+
+
+            <h1>
+
+                Validate Before
+
+                <span>You Build.</span>
+
+            </h1>
+
+
+            <p class="hero-text">
+
+                Turn startup ideas into investor-ready businesses
+                using AI-powered market research, competitor
+                analysis, SWOT generation and business validation.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <button
+                    class="btn-primary"
+                    onclick="window.location.href='venture.html'">
+
+                    Start Validation
+
+                </button>
+
+
+                <button
+                    class="btn-secondary"
+                    onclick="window.location.href='venture.html'">
+
+                    Live Demo
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= AI WORKSPACE ================= -->
+
+        <div class="hero-right">
+
+            <div class="workspace">
+
+
+                <div class="workspace-header">
+
+                    AI STRATEGY DESK
+
+                </div>
+
+
+                <div class="idea-box">
+
+                    <small>
+                        STARTUP IDEA
+                    </small>
+
+                    <h3 id="demoVentureName">
+                        Your Startup Idea
+                    </h3>
+
+                </div>
+
+
+                <div class="module">
+
+                    <span>
+                        Market Research
+                    </span>
+
+                    <span class="done">
+                        ✓
+                    </span>
+
+                </div>
+
+
+                <div class="module">
+
+                    <span>
+                        Competitor Analysis
+                    </span>
+
+                    <span class="done">
+                        ✓
+                    </span>
+
+                </div>
+
+
+                <div class="module">
+
+                    <span>
+                        Revenue Prediction
+                    </span>
+
+                    <span class="pending">
+                        ○
+                    </span>
+
+                </div>
+
+
+                <div class="module">
+
+                    <span>
+                        SWOT Analysis
+                    </span>
+
+                    <span class="pending">
+                        ○
+                    </span>
+
+                </div>
+
+
+                <div class="module">
+
+                    <span>
+                        Risk Detection
+                    </span>
+
+                    <span class="pending">
+                        ○
+                    </span>
+
+                </div>
+
+
+                <div class="progress">
+
+                    <div class="progress-bar"></div>
+
+                </div>
+
+
+                <div class="progress-text">
+
+                    AI Confidence : 68%
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PRODUCT FLOW ================= -->
+
+    <section
+        class="product-flow"
+        id="product-flow">
+
+
+        <div class="section-heading">
+
+
+            <p class="section-label">
+
+                THE FOUNDER JOURNEY
+
+            </p>
+
+
+            <h2>
+
+                From <span>idea</span> to strategy.
+
+            </h2>
+
+
+            <p>
+
+                Lumiq helps founders understand, refine and develop
+                their ideas through one connected workspace.
+
+            </p>
+
+        </div>
+
+
+        <div class="flow-container">
+
+
+            <!-- 01 -->
+
+            <div class="flow-card">
+
+                <div class="flow-number">
+                    01
+                </div>
+
+                <div class="flow-icon">
+                    ✦
+                </div>
+
+                <h3>
+                    Define Your Idea
+                </h3>
+
+                <p>
+
+                    Describe your startup, the problem you want to solve
+                    and the people you want to serve.
+
+                </p>
+
+            </div>
+
+
+            <div class="flow-line"></div>
+
+
+            <!-- 02 -->
+
+            <div class="flow-card">
+
+                <div class="flow-number">
+                    02
+                </div>
+
+                <div class="flow-icon">
+                    ◌
+                </div>
+
+                <h3>
+                    Understand the Market
+                </h3>
+
+                <p>
+
+                    Lumiq studies your market, customers, competitors
+                    and potential opportunities.
+
+                </p>
+
+            </div>
+
+
+            <div class="flow-line"></div>
+
+
+            <!-- 03 -->
+
+            <div class="flow-card">
+
+                <div class="flow-number">
+                    03
+                </div>
+
+                <div class="flow-icon">
+                    ⌁
+                </div>
+
+                <h3>
+                    Build Your Strategy
+                </h3>
+
+                <p>
+
+                    AI transforms the collected insights into a
+                    structured business strategy.
+
+                </p>
+
+            </div>
+
+
+            <div class="flow-line"></div>
+
+
+            <!-- 04 -->
+
+            <div class="flow-card">
+
+                <div class="flow-number">
+                    04
+                </div>
+
+                <div class="flow-icon">
+                    ↗
+                </div>
+
+                <h3>
+                    Make Better Decisions
+                </h3>
+
+                <p>
+
+                    Use your reports and insights to decide what
+                    to build, improve or validate next.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SCRIPTS ================= -->
+
+    <script src="js/intro.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/cursor.js"></script>
+    <script src="js/app.js"></script>
+
+
+    <!-- ================= THEME ================= -->
+
+    <script>
+
+        const themeToggle =
+            document.getElementById("themeToggle");
+
+        const themeIcon =
+            document.getElementById("themeIcon");
+
+        const themeText =
+            document.getElementById("themeText");
+
+
+        function applyTheme(theme) {
+
+            if (theme === "light") {
+
+                document.body.classList.add("light-theme");
+
+                themeIcon.textContent = "☾";
+
+                themeText.textContent = "Dark";
+
+            } else {
+
+                document.body.classList.remove("light-theme");
+
+                themeIcon.textContent = "☀";
+
+                themeText.textContent = "Light";
+
+            }
+
+        }
+
+
+        const savedTheme =
+            localStorage.getItem("lumiqTheme") || "dark";
+
+
+        applyTheme(savedTheme);
+
+
+        themeToggle.addEventListener("click", function () {
+
+            const isLight =
+                document.body.classList.contains("light-theme");
+
+
+            const newTheme =
+                isLight ? "dark" : "light";
+
+
+            localStorage.setItem(
+                "lumiqTheme",
+                newTheme
+            );
+
+
+            applyTheme(newTheme);
+
+        });
+
+
+        /* ================= VENTURE NAME ================= */
+
+        const savedVentureName =
+            localStorage.getItem("lumiqVentureName");
+
+
+        const demoVentureName =
+            document.getElementById("demoVentureName");
+
+
+        if (
+            savedVentureName &&
+            demoVentureName
+        ) {
+
+            demoVentureName.textContent =
+                savedVentureName;
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
+
+
