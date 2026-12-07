@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lumiq | Founder Command Center</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Variables -->
+    <link rel="stylesheet" href="css/variables.css">
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+
+<body class="dashboard-page">
+
+    <!-- =========================================
+         SIDEBAR
+    ========================================== -->
+
+    <aside class="sidebar">
+
+        <!-- BRAND -->
+
+        <div class="dashboard-brand">
+
+            <div class="dashboard-logo">
+                ◉
+            </div>
+
+            <span>Lumiq</span>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-section-title">
+                WORKSPACE
+            </p>
+
+
+            <a href="dashboard.html"
+               class="sidebar-link active">
+
+                <span class="sidebar-icon">⌂</span>
+                <span>Overview</span>
+
+            </a>
+
+
+            <a href="ventures.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">◈</span>
+                <span>My Ventures</span>
+
+            </a>
+
+
+            <a href="venture.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">＋</span>
+                <span>New Venture</span>
+
+            </a>
+
+
+            <p class="nav-section-title second">
+                INTELLIGENCE
+            </p>
+
+
+            <a href="reports.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">◇</span>
+                <span>Reports</span>
+
+            </a>
+
+
+            <a href="insights.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">✦</span>
+                <span>Insights</span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- SIDEBAR BOTTOM -->
+
+        <div class="sidebar-bottom">
+
+            <!-- THEME BUTTON -->
+
+            <button
+                id="themeToggle"
+                class="theme-toggle"
+                type="button">
+
+                ☀️
+                <span>Light Mode</span>
+
+            </button>
+
+
+            <!-- SETTINGS -->
+
+            <a href="settings.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">⚙</span>
+                <span>Settings</span>
+
+            </a>
+
+
+            <!-- USER -->
+
+            <div class="user-mini">
+
+                <div class="user-avatar">
+                    A
+                </div>
+
+                <div class="user-info">
+
+                    <strong>Founder</strong>
+
+                    <span>Demo Account</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- =====================================
+             TOP BAR
+        ====================================== -->
+
+        <header class="dashboard-topbar">
+
+            <div>
+
+                <p class="breadcrumb">
+                    WORKSPACE / OVERVIEW
+                </p>
+
+                <h1>
+                    Founder Command Center
+                </h1>
+
+            </div>
+
+
+            <a href="venture.html"
+               class="topbar-new">
+
+                + New Venture
+
+            </a>
+
+        </header>
+
+
+        <!-- =====================================
+             WELCOME
+        ====================================== -->
+
+        <section class="welcome-section">
+
+            <div>
+
+                <p class="welcome-label">
+                    YOUR STARTUP WORKSPACE
+                </p>
+
+                <h2>
+                    Welcome back,
+                    <span>Founder.</span>
+                </h2>
+
+                <p>
+                    Keep your ideas moving from possibility
+                    to informed decisions.
+                </p>
+
+            </div>
+
+
+            <div class="workspace-status">
+
+                <span class="status-dot"></span>
+
+                AI Workspace Ready
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             STAT CARDS
+        ====================================== -->
+
+        <section class="stats-grid">
+
+
+            <div class="stat-card">
+
+                <div class="stat-top">
+
+                    <span>
+                        Active Ventures
+                    </span>
+
+                    <span class="stat-icon">
+                        ◈
+                    </span>
+
+                </div>
+
+                <strong id="activeVenturesCount">
+                    00
+                </strong>
+
+                <p>
+                    Ideas currently in development
+                </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-top">
+
+                    <span>
+                        Strategic Reports
+                    </span>
+
+                    <span class="stat-icon">
+                        ◇
+                    </span>
+
+                </div>
+
+                <strong id="strategicReportsCount">
+                    00
+                </strong>
+
+                <p>
+                    Intelligence reports generated
+                </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-top">
+
+                    <span>
+                        AI Insights
+                    </span>
+
+                    <span class="stat-icon">
+                        ✦
+                    </span>
+
+                </div>
+
+                <strong id="aiInsightsCount">
+                    00
+                </strong>
+
+                <p>
+                    New opportunities identified
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =====================================
+             MAIN GRID
+        ====================================== -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- STARTUP JOURNEY -->
+
+            <div class="panel journey-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <p class="panel-label">
+                            DEVELOPMENT
+                        </p>
+
+                        <h3>
+                            Your Startup Journey
+                        </h3>
+
+                    </div>
+
+                    <span class="panel-menu">
+                        •••
+                    </span>
+
+                </div>
+
+
+                <div class="journey">
+
+
+                    <div class="journey-step completed">
+
+                        <div class="journey-circle">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Idea
+                            </strong>
+
+                            <span>
+                                Defined
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="journey-line completed-line"></div>
+
+
+                    <div class="journey-step completed">
+
+                        <div class="journey-circle">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Validation
+                            </strong>
+
+                            <span>
+                                Completed
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="journey-line completed-line"></div>
+
+
+                    <div class="journey-step current">
+
+                        <div class="journey-circle">
+                            3
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Strategy
+                            </strong>
+
+                            <span>
+                                Ready to build
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="journey-line"></div>
+
+
+                    <div class="journey-step">
+
+                        <div class="journey-circle">
+                            4
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                MVP
+                            </strong>
+
+                            <span>
+                                Upcoming
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+            <!-- AI INSIGHT -->
+
+            <div class="panel insight-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <p class="panel-label">
+                            LUMIQ INTELLIGENCE
+                        </p>
+
+                        <h3>
+                            Latest Insight
+                        </h3>
+
+                    </div>
+
+                    <span class="insight-symbol">
+                        ✦
+                    </span>
+
+                </div>
+
+
+                <div class="insight-content">
+
+                    <p class="insight-category">
+                        OPPORTUNITY DETECTED
+                    </p>
+
+                    <h4 id="latestInsightTitle">
+                        Loading latest insight...
+                    </h4>
+
+                    <p id="latestInsightDescription">
+                        Fetching the latest recommendation from Lumiq AI.
+                    </p>
+
+                    <button
+                        class="insight-btn"
+                        type="button">
+
+                        Explore Insight →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =====================================
+             RECENT VENTURES
+        ====================================== -->
+
+        <section class="panel ventures-panel">
+
+
+            <div class="panel-header">
+
+                <div>
+
+                    <p class="panel-label">
+                        YOUR IDEAS
+                    </p>
+
+                    <h3>
+                        Recent Ventures
+                    </h3>
+
+                </div>
+
+
+                <a href="ventures.html">
+                    View all →
+                </a>
+
+            </div>
+
+
+            <div
+                class="venture-list"
+                id="ventureList">
+
+                <div class="venture-row">
+
+                    <div class="venture-info">
+
+                        <div class="venture-icon">
+                            ...
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Loading ventures...
+                            </strong>
+
+                            <span>
+                                Fetching your saved ideas
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="venture-stage">
+
+                        <span>
+                            Loading
+                        </span>
+
+                    </div>
+
+
+                    <div class="venture-score">
+
+                        <strong>
+                            —
+                        </strong>
+
+                        <span>
+                            /100
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+        
+        
+
+    </main>
+
+
+    <!-- =========================================
+         DASHBOARD DATA
+    ========================================== -->
+
+    <script>
+
+function displayAnalysisHistory(ventures) {
+
+    const historyList =
+        document.getElementById("analysisHistoryList");
+
+    historyList.innerHTML = "";
+
+    const venturesWithHistory = ventures.filter(
+        venture =>
+            venture.versions &&
+            venture.versions.length > 0
+    );
+
+    if (venturesWithHistory.length === 0) {
+
+        historyList.innerHTML = `
+            <div class="history-empty">
+                No saved analysis versions yet.
+                Analyze a venture to build your research history.
+            </div>
+        `;
+
+        return;
+    }
+
+    venturesWithHistory.forEach(function (venture) {
+
+        const ventureCard =
+            document.createElement("div");
+
+        ventureCard.className = "history-venture";
+
+        const header =
+            document.createElement("div");
+
+        header.className = "history-venture-header";
+
+        const ventureName =
+            document.createElement("strong");
+
+        ventureName.textContent =
+            venture.name || "Untitled Venture";
+
+        const versionCount =
+            document.createElement("span");
+
+        versionCount.className = "history-count";
+
+        versionCount.textContent =
+            `${venture.total_versions} saved versions`;
+
+        header.appendChild(ventureName);
+        header.appendChild(versionCount);
+
+        ventureCard.appendChild(header);
+
+        venture.versions.forEach(function (version) {
+
+            const versionRow =
+                document.createElement("div");
+
+            versionRow.className = "history-version";
+
+            const versionInfo =
+                document.createElement("div");
+
+            versionInfo.className =
+                "history-version-info";
+
+            const versionTitle =
+                document.createElement("strong");
+
+            versionTitle.textContent =
+                `Version ${version.version}`;
+
+            const versionScore =
+                document.createElement("span");
+
+            versionScore.textContent =
+                `Validation Score: ${
+                    version.score !== null &&
+                    version.score !== undefined
+                        ? version.score + "/100"
+                        : "Not available"
+                }`;
+
+            versionInfo.appendChild(versionTitle);
+            versionInfo.appendChild(versionScore);
+
+            versionRow.appendChild(versionInfo);
+
+            ventureCard.appendChild(versionRow);
+
+        });
+
+        historyList.appendChild(ventureCard);
+
+    });
+
+}
+
+
+        async function loadVentures() {
+
+            const ventureList =
+                document.getElementById("ventureList");
+
+            try {
+
+                const response =
+                    await fetch(
+                        "http://127.0.0.1:8000/api/venture/history"
+                    );
+
+
+                if (!response.ok) {
+                    throw new Error(
+                        "Backend request failed."
+                    );
+                }
+
+
+                const data =
+                    await response.json();
+         
+
+                console.log(
+                    "Venture history:",
+                    data
+                );
+
+
+                /* =========================
+                   STATISTICS
+                ========================= */
+
+                const countElement =
+                    document.getElementById(
+                        "activeVenturesCount"
+                    );
+
+                if (countElement) {
+
+                    countElement.textContent =
+                        String(
+                            data.venture_count || 0
+                        ).padStart(2, "0");
+
+                }
+
+
+                const reportsElement =
+                    document.getElementById(
+                        "strategicReportsCount"
+                    );
+
+                if (reportsElement) {
+
+                    reportsElement.textContent =
+                        String(
+                            data.report_count || 0
+                        ).padStart(2, "0");
+
+                }
+
+
+                const insightsElement =
+                    document.getElementById(
+                        "aiInsightsCount"
+                    );
+
+                if (insightsElement) {
+
+                    insightsElement.textContent =
+                        String(
+                            data.ai_insights_count || 0
+                        ).padStart(2, "0");
+
+                }
+
+
+                /* =========================
+                   LATEST INSIGHT
+                ========================= */
+
+                const insightTitle =
+                    document.getElementById(
+                        "latestInsightTitle"
+                    );
+
+
+                if (
+                    insightTitle &&
+                    data.latest_insight
+                ) {
+
+                    insightTitle.textContent =
+                        data.latest_insight;
+
+                }
+
+
+                const insightDescription =
+                    document.getElementById(
+                        "latestInsightDescription"
+                    );
+
+
+                if (insightDescription) {
+
+                    insightDescription.textContent =
+                        "Generated from your latest startup validation report.";
+
+                }
+
+
+                /* =========================
+                   NO VENTURES
+                ========================= */
+
+                if (
+                    !data.success ||
+                    !data.ventures ||
+                    data.ventures.length === 0
+                ) {
+
+                    ventureList.innerHTML = `
+
+                        <div class="venture-row">
+
+                            <div class="venture-info">
+
+                                <div class="venture-icon">
+                                    +
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        No ventures yet
+                                    </strong>
+
+                                    <span>
+                                        Create your first startup idea
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="venture-stage">
+
+                                <span>
+                                    Start
+                                </span>
+
+                            </div>
+
+
+                            <div class="venture-score">
+
+                                <strong>
+                                    —
+                                </strong>
+
+                                <span>
+                                    /100
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    `;
+
+                    return;
+
+                }
+
+
+              
+                /* =========================
+                   DISPLAY VENTURES + VERSIONS
+                ========================= */
+
+                ventureList.innerHTML = "";
+
+                data.ventures.forEach(function (venture) {
+
+                    const firstLetter =
+                        venture.name
+                            ? venture.name.charAt(0).toUpperCase()
+                            : "?";
+
+                    const entry =
+                        document.createElement("div");
+
+                    entry.className = "venture-entry";
+
+                    const row =
+                        document.createElement("div");
+
+                    row.className = "venture-row";
+
+                    const info =
+                        document.createElement("div");
+
+                    info.className = "venture-info";
+
+                    const icon =
+                        document.createElement("div");
+
+                    icon.className = "venture-icon";
+                    icon.textContent = firstLetter;
+
+                    const details =
+                        document.createElement("div");
+
+                    const name =
+                        document.createElement("strong");
+
+                    name.textContent =
+                        venture.name || "Untitled Venture";
+
+                    const idea =
+                        document.createElement("span");
+
+                    idea.textContent = venture.idea || "";
+
+                    details.appendChild(name);
+                    details.appendChild(idea);
+
+                    info.appendChild(icon);
+                    info.appendChild(details);
+
+                    const stage =
+                        document.createElement("div");
+
+                    stage.className = "venture-stage";
+                    stage.innerHTML = "<span>Validated</span>";
+
+                    const score =
+                        document.createElement("div");
+
+                    score.className = "venture-score";
+
+                    const scoreValue =
+                        document.createElement("strong");
+
+                    scoreValue.textContent =
+                        venture.score !== null &&
+                        venture.score !== undefined
+                            ? venture.score
+                            : "—";
+
+                    const scoreLabel =
+                        document.createElement("span");
+
+                    scoreLabel.textContent = "/100";
+
+                    score.appendChild(scoreValue);
+                    score.appendChild(scoreLabel);
+
+                    row.appendChild(info);
+                    row.appendChild(stage);
+                    row.appendChild(score);
+                    // Make the venture row clickable
+row.style.cursor = "pointer";
+row.setAttribute("role", "link");
+row.setAttribute("tabindex", "0");
+
+row.addEventListener("click", function () {
+
+    window.location.href =
+        `venture_details.html?id=${venture.id}`;
+
+});
+
+row.addEventListener("keydown", function (event) {
+
+    if (event.key === "Enter" || event.key === " ") {
+
+        event.preventDefault();
+
+        window.location.href =
+            `venture_details.html?id=${venture.id}`;
+
+    }
+
+});
+
+                    entry.appendChild(row);
+
+                    /* ANALYSIS VERSIONS */
+
+                    if (
+                        venture.versions &&
+                        venture.versions.length > 0
+                    ) {
+
+                        const versionsBox =
+                            document.createElement("div");
+
+                        versionsBox.className =
+                            "venture-versions";
+
+                        const heading =
+                            document.createElement("div");
+
+                        heading.className =
+                            "venture-versions-heading";
+
+                        const headingTitle =
+                            document.createElement("strong");
+
+                        headingTitle.textContent =
+                            "ANALYSIS VERSIONS";
+
+                        const count =
+                            document.createElement("span");
+
+                        count.textContent =
+                            `${venture.total_versions} saved`;
+
+                        heading.appendChild(headingTitle);
+                        heading.appendChild(count);
+
+                        versionsBox.appendChild(heading);
+
+                        venture.versions.forEach(
+                            function (version, index) {
+
+                                const versionRow =
+                                    document.createElement("div");
+
+                                versionRow.className =
+                                    "venture-version-row";
+
+                                const versionName =
+                                    document.createElement("div");
+
+                                versionName.className =
+                                    "venture-version-name";
+
+                                const title =
+                                    document.createElement("strong");
+
+                                title.textContent =
+                                    `Version ${version.version}`;
+
+                                versionName.appendChild(title);
+
+                                if (index === 0) {
+
+                                    const latest =
+                                        document.createElement("span");
+
+                                    latest.className =
+                                        "venture-version-latest";
+
+                                    latest.textContent = "LATEST";
+
+                                    versionName.appendChild(latest);
+
+                                }
+
+                                const versionScore =
+                                    document.createElement("span");
+
+                                versionScore.className =
+                                    "venture-version-score";
+
+                                versionScore.textContent =
+                                    version.score !== null &&
+                                    version.score !== undefined
+                                        ? `${version.score}/100`
+                                        : "—";
+
+                                versionRow.appendChild(versionName);
+                                versionRow.appendChild(versionScore);
+
+                                versionsBox.appendChild(versionRow);
+
+                            }
+                        );
+
+                        entry.appendChild(versionsBox);
+
+                    }
+
+                    ventureList.appendChild(entry);
+
+                });
+
+
+
+            }
+
+            catch (error) {
+
+                console.error(
+                    "Could not load venture history:",
+                    error
+                );
+
+
+                ventureList.innerHTML = `
+
+                    <div class="loading-message">
+
+                        Unable to load ventures.
+                        Please make sure the Lumiq backend is running.
+
+                    </div>
+
+                `;
+
+            }
+
+        }
+
+
+        loadVentures();
+
+    </script>
+
+
+    <!-- =========================================
+         CENTRALIZED THEME SYSTEM
+    ========================================== -->
+
+    <script src="js/theme.js"></script>
+
+
+</body>
+
+</html>

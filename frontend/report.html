@@ -1,0 +1,4201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Lumiq | Intelligence Report</title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+
+        /* =====================================================
+           VARIABLES
+        ===================================================== */
+
+        :root {
+
+            --bg: #0b0f18;
+            --bg-soft: #111722;
+            --card: #151b27;
+            --card-hover: #1b2331;
+
+            --border: rgba(255,255,255,0.09);
+
+            --text: #f5f7fb;
+            --muted: #9da6b8;
+            --muted-light: #c7cdd8;
+
+            --accent: #ffffff;
+            --accent-soft: rgba(255,255,255,0.07);
+
+            --positive: #75e6a8;
+            --warning: #f3c969;
+            --negative: #f18484;
+            --blue: #86b7ff;
+
+            --radius: 20px;
+        }
+
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+
+            background:
+                radial-gradient(
+                    circle at 82% 8%,
+                    rgba(255,255,255,0.045),
+                    transparent 28%
+                ),
+                radial-gradient(
+                    circle at 8% 42%,
+                    rgba(255,255,255,0.025),
+                    transparent 30%
+                ),
+                var(--bg);
+
+            color: var(--text);
+
+            font-family: "Inter", sans-serif;
+
+            line-height: 1.6;
+
+            min-height: 100vh;
+        }
+
+
+        body.light-theme {
+
+            --bg: #f4f6fa;
+            --bg-soft: #ffffff;
+            --card: #ffffff;
+            --card-hover: #f8f9fc;
+
+            --border: rgba(15,23,42,0.10);
+
+            --text: #111827;
+            --muted: #687386;
+            --muted-light: #465064;
+
+            --accent: #111827;
+            --accent-soft: rgba(15,23,42,0.06);
+        }
+
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+
+        button {
+            font-family: inherit;
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        .report-header {
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 100;
+
+            height: 78px;
+
+            display: flex;
+
+            align-items: center;
+
+            padding: 0 5vw;
+
+            background: rgba(11,15,24,0.90);
+
+            backdrop-filter: blur(18px);
+
+            border-bottom: 1px solid var(--border);
+        }
+
+
+        body.light-theme .report-header {
+
+            background: rgba(244,246,250,0.92);
+        }
+
+
+        .brand {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 12px;
+
+            min-width: 220px;
+        }
+
+
+        .brand-logo {
+
+            width: 38px;
+
+            height: 38px;
+
+            border: 1px solid var(--border);
+
+            border-radius: 11px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 14px;
+        }
+
+
+        .brand-name {
+
+            font-family: "Poppins", sans-serif;
+
+            font-size: 22px;
+
+            font-weight: 700;
+
+            letter-spacing: -0.5px;
+        }
+
+
+        .header-title {
+
+            flex: 1;
+        }
+
+
+        .header-title small {
+
+            display: block;
+
+            color: var(--muted);
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+            letter-spacing: 2px;
+        }
+
+
+        .header-title strong {
+
+            display: block;
+
+            font-family: "Poppins", sans-serif;
+
+            font-size: 15px;
+
+            margin-top: 1px;
+        }
+
+
+        .header-actions {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+        }
+
+
+        .header-button {
+
+            border: 1px solid var(--border);
+
+            background: var(--card);
+
+            color: var(--text);
+
+            padding: 10px 16px;
+
+            border-radius: 11px;
+
+            cursor: pointer;
+
+            font-size: 14px;
+
+            font-weight: 600;
+
+            transition: 0.2s ease;
+        }
+
+
+        .header-button:hover {
+
+            background: var(--card-hover);
+
+            transform: translateY(-1px);
+        }
+
+
+        /* =====================================================
+           MAIN
+        ===================================================== */
+
+        .report-main {
+
+            width: min(1180px, 90%);
+
+            margin: 0 auto;
+
+            padding: 55px 0 90px;
+        }
+
+
+        /* =====================================================
+           INTRO
+        ===================================================== */
+
+        .intro {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            gap: 40px;
+
+            margin-bottom: 42px;
+        }
+
+
+        .intro-label {
+
+            color: var(--muted);
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 2.2px;
+
+            margin-bottom: 9px;
+        }
+
+
+        .intro h1 {
+
+            font-family: "Poppins", sans-serif;
+
+            font-size: clamp(34px, 5vw, 56px);
+
+            line-height: 1.05;
+
+            letter-spacing: -2px;
+
+            margin-bottom: 16px;
+        }
+
+
+        .intro-idea {
+
+            max-width: 780px;
+
+            color: var(--muted-light);
+
+            font-size: 16px;
+
+            line-height: 1.8;
+        }
+
+
+        .date-box {
+
+            min-width: 170px;
+
+            text-align: right;
+
+            color: var(--muted);
+
+            font-size: 11px;
+
+            letter-spacing: 1px;
+
+            font-weight: 700;
+        }
+
+
+        .date-box strong {
+
+            display: block;
+
+            color: var(--text);
+
+            margin-top: 6px;
+
+            font-size: 14px;
+
+            letter-spacing: 0;
+        }
+
+
+        /* =====================================================
+           ERROR
+        ===================================================== */
+
+        .error-box {
+
+            display: none;
+
+            margin-bottom: 30px;
+
+            padding: 18px 20px;
+
+            border: 1px solid rgba(241,132,132,0.25);
+
+            background: rgba(241,132,132,0.07);
+
+            border-radius: 15px;
+
+            color: var(--negative);
+
+            font-size: 14px;
+        }
+
+
+        .error-box.show {
+            display: block;
+        }
+
+
+        /* =====================================================
+           SECTION
+        ===================================================== */
+
+        .section {
+
+            margin-bottom: 58px;
+        }
+
+
+        .section-heading {
+
+            margin-bottom: 22px;
+        }
+
+
+        .section-heading small {
+
+            display: block;
+
+            color: var(--muted);
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+            letter-spacing: 2.2px;
+
+            margin-bottom: 7px;
+        }
+
+
+        .section-heading h2 {
+
+            font-family: "Poppins", sans-serif;
+
+            font-size: 30px;
+
+            letter-spacing: -0.8px;
+        }
+
+
+        .section-heading p {
+
+            color: var(--muted);
+
+            font-size: 14px;
+
+            margin-top: 5px;
+        }
+
+
+        /* =====================================================
+           SCORE
+        ===================================================== */
+
+        .score-card {
+
+            display: grid;
+
+            grid-template-columns: 180px 1fr auto;
+
+            align-items: center;
+
+            gap: 35px;
+
+            padding: 34px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(255,255,255,0.055),
+                    rgba(255,255,255,0.015)
+                );
+
+            border: 1px solid var(--border);
+
+            border-radius: 24px;
+
+            margin-bottom: 20px;
+        }
+
+
+        .score-circle {
+
+            width: 145px;
+
+            height: 145px;
+
+            border-radius: 50%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            background:
+                conic-gradient(
+                    var(--text) var(--score-progress, 0%),
+                    rgba(255,255,255,0.10) 0
+                );
+
+            position: relative;
+        }
+
+
+        .score-circle::after {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 10px;
+
+            border-radius: 50%;
+
+            background: var(--card);
+        }
+
+
+        .score-number {
+
+            position: relative;
+
+            z-index: 2;
+
+            text-align: center;
+        }
+
+
+        .score-number strong {
+
+            display: block;
+
+            font-family: "Poppins", sans-serif;
+
+            font-size: 42px;
+
+            line-height: 1;
+        }
+
+
+        .score-number span {
+
+            color: var(--muted);
+
+            font-size: 12px;
+        }
+
+
+        .score-content .label {
+
+            color: var(--muted);
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 2px;
+
+            margin-bottom: 7px;
+        }
+
+
+        .score-content h2 {
+
+            font-family: "Poppins", sans-serif;
+
+            font-size: 29px;
+
+            line-height: 1.2;
+
+            margin-bottom: 10px;
+        }
+
+
+        .score-content p {
+
+            color: var(--muted-light);
+
+            max-width: 620px;
+
+            font-size: 15px;
+        }
+
+
+        .score-badge {
+
+            border: 1px solid var(--border);
+
+            background: var(--accent-soft);
+
+            border-radius: 999px;
+
+            padding: 9px 15px;
+
+            white-space: nowrap;
+
+            font-size: 13px;
+
+            font-weight: 600;
+        }
+
+
+        .score-badge::before {
+
+            content: "●";
+
+            margin-right: 8px;
+
+            color: var(--positive);
+        }
+
+
+        /* =====================================================
+           FACTORS
+        ===================================================== */
+
+        .factor-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(5, 1fr);
+
+            gap: 14px;
+
+            margin-bottom: 55px;
+        }
+
+
+        .factor {
+
+            background: var(--card);
+
+            border: 1px solid var(--border);
+
+            border-radius: var(--radius);
+
+            padding: 21px;
+        }
+
+
+        .factor-top {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            gap: 10px;
+
+            margin-bottom: 12px;
+        }
+
+
+        .factor-name {
+
+            color: var(--muted);
+
+            font-size: 12px;
+
+            font-weight: 600;
+        }
+
+
+        .factor-score {
+
+            font-family: "Poppins", sans-serif;
+
+            font-size: 25px;
+
+            font-weight: 700;
+        }
+
+
+        .bar {
+
+            height: 5px;
+
+            border-radius: 99px;
+
+            background: rgba(255,255,255,0.09);
+
+            overflow: hidden;
+        }
+
+
+        .bar span {
+
+            display: block;
+
+            height: 100%;
+
+            width: 0;
+
+            background: var(--text);
+
+            border-radius: inherit;
+
+            transition: width 0.8s ease;
+        }
+
+
+        .factor-status {
+
+            color: var(--muted);
+
+            font-size: 11px;
+
+            margin-top: 9px;
+        }
+
+
+        /* =====================================================
+           VENTURE OVERVIEW
+        ===================================================== */
+
+        .overview-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 15px;
+        }
+
+
+        .overview-card {
+
+            background: var(--card);
+
+            border: 1px solid var(--border);
+
+            border-radius: var(--radius);
+
+            padding: 25px;
+        }
+
+
+        .overview-card.full {
+
+            grid-column: 1 / -1;
+        }
+
+
+        .overview-label {
+
+            color: var(--muted);
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+            letter-spacing: 1.8px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 8px;
+        }
+
+
+        .overview-card h3 {
+
+            font-family: "Poppins", sans-serif;
+
+            font-size: 18px;
+
+            margin-bottom: 8px;
+        }
+
+
+        .overview-card p {
+
+            color: var(--muted-light);
+
+            font-size: 14px;
+
+            line-height: 1.75;
+        }
+
+
+        /* =====================================================
+           SIGNALS
+        ===================================================== */
+
+        .signal-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 15px;
+        }
+
+
+        .signal {
+
+            background: var(--card);
+
+            border: 1px solid var(--border);
+
+            border-radius: var(--radius);
+
+            padding: 25px;
+        }
+
+
+        .signal-number {
+
+            color: var(--muted);
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 1px;
+
+            margin-bottom: 18px;
+
+            display: block;
+        }
+
+
+        .signal h3 {
+
+            font-family: "Poppins", sans-serif;
+
+            font-size: 18px;
+
+            margin-bottom: 9px;
+        }
+
+
+        .signal p {
+
+            color: var(--muted-light);
+
+            font-size: 14px;
+
+            line-height: 1.7;
+        }
+
+
+        .signal-tag {
+
+            display: inline-block;
+
+            margin-top: 18px;
+
+            padding: 6px 10px;
+
+            border-radius: 999px;
+
+            background: var(--accent-soft);
+
+            color: var(--muted-light);
+
+            font-size: 11px;
+
+            font-weight: 600;
+        }
+
+
+        /* =====================================================
+           TWO COLUMN
+        ===================================================== */
+
+        .two-column {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 18px;
+        }
+
+
+        .panel {
+
+            background: var(--card);
+
+            border: 1px solid var(--border);
+
+            border-radius: var(--radius);
+
+            padding: 27px;
+        }
+
+
+        .panel h3 {
+
+            font-family: "Poppins", sans-serif;
+
+            font-size: 20px;
+
+            margin-bottom: 18px;
+        }
+
+
+        .panel-summary {
+
+            color: var(--muted-light);
+
+            font-size: 14px;
+
+            line-height: 1.8;
+
+            margin-bottom: 20px;
+        }
+
+
+        /* =====================================================
+           INSIGHT LIST
+        ===================================================== */
+
+        .insight-list {
+
+            list-style: none;
+        }
+
+
+        .insight-list li {
+
+            position: relative;
+
+            padding: 11px 0 11px 20px;
+
+            border-top: 1px solid var(--border);
+
+            color: var(--muted-light);
+
+            font-size: 14px;
+        }
+
+
+        .insight-list li::before {
+
+            content: "•";
+
+            position: absolute;
+
+            left: 2px;
+
+            color: var(--text);
+        }
+
+
+        /* =====================================================
+           COMPETITORS
+        ===================================================== */
+
+        .competitor-list {
+
+            display: grid;
+
+            gap: 12px;
+        }
+
+
+        .competitor {
+
+            padding: 19px;
+
+            border: 1px solid var(--border);
+
+            border-radius: 14px;
+
+            background: var(--bg-soft);
+        }
+
+
+        .competitor-header {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            gap: 15px;
+
+            margin-bottom: 8px;
+        }
+
+
+        .competitor-name {
+
+            font-weight: 700;
+
+            font-size: 15px;
+        }
+
+
+        .competitor-type {
+
+            color: var(--muted);
+
+            font-size: 11px;
+
+            white-space: nowrap;
+        }
+
+
+        .competitor p {
+
+            color: var(--muted);
+
+            font-size: 13px;
+
+            margin-bottom: 11px;
+        }
+
+
+        .competitor-meta {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 10px;
+        }
+
+
+        .competitor-meta div {
+
+            font-size: 12px;
+
+            color: var(--muted);
+        }
+
+
+        .competitor-meta strong {
+
+            display: block;
+
+            color: var(--muted-light);
+
+            font-size: 12px;
+
+            margin-top: 2px;
+        }
+
+
+        /* =====================================================
+           SWOT
+        ===================================================== */
+
+        .swot-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 15px;
+        }
+
+
+        .swot-card {
+
+            border: 1px solid var(--border);
+
+            border-radius: var(--radius);
+
+            padding: 25px;
+
+            background: var(--card);
+        }
+
+
+        .swot-letter {
+
+            width: 38px;
+
+            height: 38px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 10px;
+
+            background: var(--accent-soft);
+
+            font-family: "Poppins", sans-serif;
+
+            font-weight: 700;
+
+            margin-bottom: 15px;
+        }
+
+
+        .swot-card h3 {
+
+            font-family: "Poppins", sans-serif;
+
+            font-size: 19px;
+
+            margin-bottom: 12px;
+        }
+
+
+        .swot-card ul {
+
+            list-style: none;
+        }
+
+
+        .swot-card li {
+
+            color: var(--muted-light);
+
+            font-size: 13px;
+
+            line-height: 1.65;
+
+            padding: 12px 0 12px 18px;
+
+            border-top: 1px solid var(--border);
+
+            position: relative;
+        }
+
+
+        .swot-card li::before {
+
+            content: "—";
+
+            position: absolute;
+
+            left: 0;
+
+            top: 12px;
+
+            color: var(--muted);
+        }
+
+
+        .swot-item-title {
+
+            display: block;
+
+            color: var(--text);
+
+            font-weight: 700;
+
+            margin-bottom: 3px;
+        }
+
+
+        .swot-item-description {
+
+            display: block;
+
+            color: var(--muted-light);
+
+        }
+
+
+        /* =====================================================
+           RISKS
+        ===================================================== */
+
+        .risk-list {
+
+            display: grid;
+
+            gap: 12px;
+        }
+
+
+        .risk {
+
+            display: grid;
+
+            grid-template-columns: 1fr auto;
+
+            gap: 20px;
+
+            padding: 19px;
+
+            border: 1px solid var(--border);
+
+            border-radius: 14px;
+
+            background: var(--card);
+        }
+
+
+        .risk strong {
+
+            display: block;
+
+            font-size: 15px;
+
+            margin-bottom: 4px;
+        }
+
+
+        .risk p {
+
+            color: var(--muted);
+
+            font-size: 13px;
+        }
+
+
+        .severity {
+
+            align-self: start;
+
+            padding: 5px 9px;
+
+            border-radius: 999px;
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+            text-transform: uppercase;
+
+            letter-spacing: 0.7px;
+
+            background: var(--accent-soft);
+        }
+
+
+        .severity.high {
+
+            color: var(--negative);
+
+            border: 1px solid rgba(241,132,132,0.2);
+        }
+
+
+        .severity.medium {
+
+            color: var(--warning);
+
+            border: 1px solid rgba(243,201,105,0.2);
+        }
+
+
+        .severity.low {
+
+            color: var(--positive);
+
+            border: 1px solid rgba(117,230,168,0.2);
+        }
+
+
+        /* =====================================================
+           RECOMMENDATION
+        ===================================================== */
+
+        .recommendation {
+
+            padding: 34px;
+
+            border-radius: 22px;
+
+            border: 1px solid var(--border);
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(255,255,255,0.06),
+                    rgba(255,255,255,0.015)
+                );
+        }
+
+
+        .recommendation-label {
+
+            color: var(--muted);
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+            letter-spacing: 2px;
+
+            margin-bottom: 9px;
+        }
+
+
+        .recommendation h2 {
+
+            font-family: "Poppins", sans-serif;
+
+            font-size: 28px;
+
+            margin-bottom: 12px;
+        }
+
+
+        .recommendation p {
+
+            color: var(--muted-light);
+
+            font-size: 15px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================================
+           NEXT MOVES
+        ===================================================== */
+
+        .next-list {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 14px;
+        }
+
+
+        .next {
+
+            display: flex;
+
+            gap: 15px;
+
+            padding: 20px;
+
+            background: var(--card);
+
+            border: 1px solid var(--border);
+
+            border-radius: 15px;
+        }
+
+
+        .next-number {
+
+            min-width: 31px;
+
+            color: var(--muted);
+
+            font-size: 11px;
+
+            font-weight: 700;
+        }
+
+
+        .next strong {
+
+            display: block;
+
+            font-size: 14px;
+
+            margin-bottom: 4px;
+        }
+
+
+        .next p {
+
+            color: var(--muted);
+
+            font-size: 12px;
+        }
+
+
+        /* =====================================================
+           EVIDENCE
+        ===================================================== */
+
+        .evidence-list {
+
+            display: grid;
+
+            gap: 10px;
+        }
+
+
+        .evidence {
+
+            padding: 17px 19px;
+
+            border: 1px solid var(--border);
+
+            border-radius: 13px;
+
+            background: var(--card);
+        }
+
+
+        .evidence strong {
+
+            display: block;
+
+            font-size: 13px;
+
+            margin-bottom: 5px;
+        }
+
+
+        .evidence span {
+
+            color: var(--muted);
+
+            font-size: 12px;
+        }
+
+
+        .evidence a {
+
+            color: var(--muted-light);
+
+            font-size: 11px;
+
+            word-break: break-all;
+
+            display: block;
+
+            margin-top: 5px;
+        }
+
+
+        /* =====================================================
+           EMPTY
+        ===================================================== */
+
+        .empty {
+
+            color: var(--muted);
+
+            font-size: 13px;
+
+            padding: 10px 0;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+
+            padding-top: 35px;
+
+            border-top: 1px solid var(--border);
+
+            color: var(--muted);
+
+            font-size: 12px;
+
+            text-align: center;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 1050px) {
+
+            .factor-grid {
+
+                grid-template-columns:
+                    repeat(3, 1fr);
+            }
+        }
+
+
+        @media (max-width: 900px) {
+
+            .score-card {
+
+                grid-template-columns: 1fr;
+
+                text-align: center;
+            }
+
+
+            .score-circle {
+
+                margin: 0 auto;
+            }
+
+
+            .score-content p {
+
+                margin: 0 auto;
+            }
+
+
+            .score-badge {
+
+                justify-self: center;
+            }
+
+
+            .factor-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+
+            .signal-grid,
+            .two-column {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .overview-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .overview-card.full {
+
+                grid-column: auto;
+            }
+
+
+            .intro {
+
+                flex-direction: column;
+            }
+
+
+            .date-box {
+
+                text-align: left;
+            }
+        }
+
+
+        @media (max-width: 620px) {
+
+            .report-header {
+
+                padding: 0 20px;
+            }
+
+
+            .header-title {
+
+                display: none;
+            }
+
+
+            .brand {
+
+                min-width: auto;
+
+                flex: 1;
+            }
+
+
+            .header-button {
+
+                padding: 9px 11px;
+            }
+
+
+            .report-main {
+
+                width: 92%;
+
+                padding-top: 35px;
+            }
+
+
+            .factor-grid,
+            .swot-grid,
+            .next-list {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .score-card {
+
+                padding: 25px;
+            }
+
+
+            .score-content h2 {
+
+                font-size: 24px;
+            }
+
+
+            .risk {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .competitor-meta {
+
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+
+<header class="report-header">
+
+    <a
+        href="dashboard.html"
+        class="brand"
+    >
+        <div class="brand-logo">
+            ◉
+        </div>
+
+        <span class="brand-name">
+            Lumiq
+        </span>
+    </a>
+
+    <div class="header-title">
+        <small>
+            INTELLIGENCE
+        </small>
+
+        <strong>
+            Venture Report
+        </strong>
+    </div>
+
+    <div class="header-actions">
+
+        <button
+            class="header-button"
+            id="themeToggle"
+            type="button"
+        >
+            ☼
+        </button>
+
+        <button
+            class="header-button"
+            id="downloadPdfButton"
+            type="button"
+        >
+            ↓ Download PDF
+        </button>
+
+        <a
+            href="dashboard.html"
+            class="header-button"
+        >
+            ← Dashboard
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     MAIN
+========================================================= -->
+
+<main class="report-main">
+
+
+    <!-- =====================================================
+         INTRO
+    ====================================================== -->
+
+    <section class="intro">
+
+        <div>
+
+            <p class="intro-label">
+                LUMIQ INTELLIGENCE REPORT
+            </p>
+
+            <h1 id="ventureName">
+                Your Venture
+            </h1>
+
+            <p
+                class="intro-idea"
+                id="ventureIdea"
+            >
+                Strategic analysis generated from your startup idea.
+            </p>
+
+        </div>
+
+
+        <div class="date-box">
+
+            ANALYSIS COMPLETED
+
+            <strong id="reportDate">
+                —
+            </strong>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         ERROR
+    ====================================================== -->
+
+    <div
+        class="error-box"
+        id="errorBox"
+    ></div>
+
+
+
+    <!-- =====================================================
+         SCORE
+    ====================================================== -->
+
+    <section>
+
+        <div class="score-card">
+
+            <div
+                class="score-circle"
+                id="scoreCircle"
+            >
+
+                <div class="score-number">
+
+                    <strong id="validationScore">
+                        —
+                    </strong>
+
+                    <span>
+                        /100
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="score-content">
+
+                <p class="label">
+                    LUMIQ VALIDATION SCORE
+                </p>
+
+                <h2 id="scoreTitle">
+                    Analyzing opportunity
+                </h2>
+
+                <p id="scoreDescription">
+                    Lumiq is evaluating the venture across market demand,
+                    competition, differentiation, viability and opportunity.
+                </p>
+
+            </div>
+
+
+            <div
+                class="score-badge"
+                id="scoreBadge"
+            >
+                Analyzing
+            </div>
+
+        </div>
+
+
+
+        <!-- FACTORS -->
+
+        <div class="factor-grid">
+
+
+            <!-- MARKET DEMAND -->
+
+            <div class="factor">
+
+                <div class="factor-top">
+
+                    <span class="factor-name">
+                        Market Demand
+                    </span>
+
+                    <strong
+                        class="factor-score"
+                        id="marketScore"
+                    >
+                        —
+                    </strong>
+
+                </div>
+
+                <div class="bar">
+
+                    <span id="marketBar"></span>
+
+                </div>
+
+                <p
+                    class="factor-status"
+                    id="marketStatus"
+                >
+                    —
+                </p>
+
+            </div>
+
+
+
+            <!-- COMPETITION -->
+
+            <div class="factor">
+
+                <div class="factor-top">
+
+                    <span class="factor-name">
+                        Competition
+                    </span>
+
+                    <strong
+                        class="factor-score"
+                        id="competitionScore"
+                    >
+                        —
+                    </strong>
+
+                </div>
+
+                <div class="bar">
+
+                    <span id="competitionBar"></span>
+
+                </div>
+
+                <p
+                    class="factor-status"
+                    id="competitionStatus"
+                >
+                    —
+                </p>
+
+            </div>
+
+
+
+            <!-- DIFFERENTIATION -->
+
+            <div class="factor">
+
+                <div class="factor-top">
+
+                    <span class="factor-name">
+                        Differentiation
+                    </span>
+
+                    <strong
+                        class="factor-score"
+                        id="differentiationScore"
+                    >
+                        —
+                    </strong>
+
+                </div>
+
+                <div class="bar">
+
+                    <span id="differentiationBar"></span>
+
+                </div>
+
+                <p
+                    class="factor-status"
+                    id="differentiationStatus"
+                >
+                    —
+                </p>
+
+            </div>
+
+
+
+            <!-- BUSINESS VIABILITY -->
+
+            <div class="factor">
+
+                <div class="factor-top">
+
+                    <span class="factor-name">
+                        Business Viability
+                    </span>
+
+                    <strong
+                        class="factor-score"
+                        id="viabilityScore"
+                    >
+                        —
+                    </strong>
+
+                </div>
+
+                <div class="bar">
+
+                    <span id="viabilityBar"></span>
+
+                </div>
+
+                <p
+                    class="factor-status"
+                    id="viabilityStatus"
+                >
+                    —
+                </p>
+
+            </div>
+
+
+
+            <!-- MARKET OPPORTUNITY -->
+
+            <div class="factor">
+
+                <div class="factor-top">
+
+                    <span class="factor-name">
+                        Market Opportunity
+                    </span>
+
+                    <strong
+                        class="factor-score"
+                        id="opportunityScore"
+                    >
+                        —
+                    </strong>
+
+                </div>
+
+                <div class="bar">
+
+                    <span id="opportunityBar"></span>
+
+                </div>
+
+                <p
+                    class="factor-status"
+                    id="opportunityStatus"
+                >
+                    —
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         VENTURE OVERVIEW
+    ====================================================== -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <small>
+                VENTURE OVERVIEW
+            </small>
+
+            <h2>
+                Understanding the idea
+            </h2>
+
+            <p>
+                Lumiq's structured interpretation of the venture before
+                evaluating its market potential.
+            </p>
+
+        </div>
+
+
+        <div class="overview-grid">
+
+
+            <div class="overview-card">
+
+                <div class="overview-label">
+                    What it is
+                </div>
+
+                <h3>
+                    Venture concept
+                </h3>
+
+                <p id="overviewWhat">
+                    —
+                </p>
+
+            </div>
+
+
+            <div class="overview-card">
+
+                <div class="overview-label">
+                    Problem
+                </div>
+
+                <h3>
+                    Problem solved
+                </h3>
+
+                <p id="overviewProblem">
+                    —
+                </p>
+
+            </div>
+
+
+            <div class="overview-card">
+
+                <div class="overview-label">
+                    Target users
+                </div>
+
+                <h3>
+                    Who it serves
+                </h3>
+
+                <p id="overviewUsers">
+                    —
+                </p>
+
+            </div>
+
+
+            <div class="overview-card">
+
+                <div class="overview-label">
+                    Operating model
+                </div>
+
+                <h3>
+                    How it works
+                </h3>
+
+                <p id="overviewHow">
+                    —
+                </p>
+
+            </div>
+
+
+            <div class="overview-card full">
+
+                <div class="overview-label">
+                    Value proposition
+                </div>
+
+                <h3>
+                    Why users may choose it
+                </h3>
+
+                <p id="overviewValue">
+                    —
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         KEY SIGNALS
+    ====================================================== -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <small>
+                KEY SIGNALS
+            </small>
+
+            <h2>
+                What Lumiq discovered
+            </h2>
+
+            <p>
+                The strongest signals identified during validation.
+            </p>
+
+        </div>
+
+
+        <div class="signal-grid">
+
+
+            <div class="signal">
+
+                <span class="signal-number">
+                    01
+                </span>
+
+                <h3>
+                    Market Demand
+                </h3>
+
+                <p id="signalMarket">
+                    —
+                </p>
+
+                <span
+                    class="signal-tag"
+                    id="signalMarketTag"
+                >
+                    —
+                </span>
+
+            </div>
+
+
+
+            <div class="signal">
+
+                <span class="signal-number">
+                    02
+                </span>
+
+                <h3>
+                    Competition
+                </h3>
+
+                <p id="signalCompetition">
+                    —
+                </p>
+
+                <span
+                    class="signal-tag"
+                    id="signalCompetitionTag"
+                >
+                    —
+                </span>
+
+            </div>
+
+
+
+            <div class="signal">
+
+                <span class="signal-number">
+                    03
+                </span>
+
+                <h3>
+                    Differentiation
+                </h3>
+
+                <p id="signalDifferentiation">
+                    —
+                </p>
+
+                <span
+                    class="signal-tag"
+                    id="signalDifferentiationTag"
+                >
+                    —
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         MARKET INTELLIGENCE
+    ====================================================== -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <small>
+                MARKET INTELLIGENCE
+            </small>
+
+            <h2>
+                Market Overview
+            </h2>
+
+            <p>
+                Demand signals, trends, customers and barriers identified
+                through research.
+            </p>
+
+        </div>
+
+
+        <div class="two-column">
+
+
+            <div class="panel">
+
+                <h3>
+                    Market assessment
+                </h3>
+
+                <p
+                    class="panel-summary"
+                    id="marketSummary"
+                >
+                    —
+                </p>
+
+                <ul
+                    class="insight-list"
+                    id="demandSignals"
+                ></ul>
+
+            </div>
+
+
+
+            <div class="panel">
+
+                <h3>
+                    Market trends
+                </h3>
+
+                <ul
+                    class="insight-list"
+                    id="marketTrends"
+                ></ul>
+
+            </div>
+
+
+
+            <div class="panel">
+
+                <h3>
+                    Target customers
+                </h3>
+
+                <ul
+                    class="insight-list"
+                    id="targetCustomers"
+                ></ul>
+
+            </div>
+
+
+
+            <div class="panel">
+
+                <h3>
+                    Barriers to entry
+                </h3>
+
+                <ul
+                    class="insight-list"
+                    id="barriers"
+                ></ul>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         COMPETITIVE LANDSCAPE
+    ====================================================== -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <small>
+                COMPETITIVE LANDSCAPE
+            </small>
+
+            <h2>
+                Who already serves this problem?
+            </h2>
+
+            <p>
+                Lumiq separates direct competitors from indirect alternatives
+                and identifies gaps worth exploiting.
+            </p>
+
+        </div>
+
+
+        <div class="panel">
+
+            <div
+                class="competitor-list"
+                id="competitorList"
+            ></div>
+
+
+            <div style="margin-top:25px;">
+
+                <h3>
+                    Indirect alternatives
+                </h3>
+
+                <ul
+                    class="insight-list"
+                    id="indirectCompetitors"
+                ></ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         COMPETITIVE GAPS
+    ====================================================== -->
+
+    <section class="section">
+
+        <div class="two-column">
+
+
+            <div class="panel">
+
+                <h3>
+                    Potential competitive advantages
+                </h3>
+
+                <ul
+                    class="insight-list"
+                    id="competitiveAdvantages"
+                ></ul>
+
+            </div>
+
+
+            <div class="panel">
+
+                <h3>
+                    Competitive gaps
+                </h3>
+
+                <ul
+                    class="insight-list"
+                    id="competitiveGaps"
+                ></ul>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         SWOT
+    ====================================================== -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <small>
+                STRATEGIC ANALYSIS
+            </small>
+
+            <h2>
+                SWOT Analysis
+            </h2>
+
+            <p>
+                Strengths and weaknesses are internal to the venture;
+                opportunities and threats come from the surrounding market.
+            </p>
+
+        </div>
+
+
+        <div class="swot-grid">
+
+
+            <div class="swot-card">
+
+                <div class="swot-letter">
+                    S
+                </div>
+
+                <h3>
+                    Strengths
+                </h3>
+
+                <ul id="strengthsList"></ul>
+
+            </div>
+
+
+
+            <div class="swot-card">
+
+                <div class="swot-letter">
+                    W
+                </div>
+
+                <h3>
+                    Weaknesses
+                </h3>
+
+                <ul id="weaknessesList"></ul>
+
+            </div>
+
+
+
+            <div class="swot-card">
+
+                <div class="swot-letter">
+                    O
+                </div>
+
+                <h3>
+                    Opportunities
+                </h3>
+
+                <ul id="opportunitiesList"></ul>
+
+            </div>
+
+
+
+            <div class="swot-card">
+
+                <div class="swot-letter">
+                    T
+                </div>
+
+                <h3>
+                    Threats
+                </h3>
+
+                <ul id="threatsList"></ul>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         RISKS
+    ====================================================== -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <small>
+                RISK DETECTION
+            </small>
+
+            <h2>
+                What could go wrong?
+            </h2>
+
+            <p>
+                Key risks Lumiq believes should be tested before significant
+                investment.
+            </p>
+
+        </div>
+
+
+        <div
+            class="risk-list"
+            id="riskList"
+        ></div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         RECOMMENDATION
+    ====================================================== -->
+
+    <section class="section">
+
+        <div class="recommendation">
+
+            <p class="recommendation-label">
+                LUMIQ STRATEGIC RECOMMENDATION
+            </p>
+
+            <h2 id="recommendationTitle">
+                Strategic recommendation
+            </h2>
+
+            <p id="recommendationText">
+                —
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         NEXT MOVES
+    ====================================================== -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <small>
+                RECOMMENDED NEXT MOVES
+            </small>
+
+            <h2>
+                What should happen next?
+            </h2>
+
+            <p>
+                Practical actions derived from the validation.
+            </p>
+
+        </div>
+
+
+        <div
+            class="next-list"
+            id="nextMoves"
+        ></div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         EVIDENCE
+    ====================================================== -->
+
+    <section class="section">
+
+        <div class="section-heading">
+
+            <small>
+                RESEARCH EVIDENCE
+            </small>
+
+            <h2>
+                What supports the analysis?
+            </h2>
+
+            <p>
+                Sources returned by Lumiq during market and competitor
+                research.
+            </p>
+
+        </div>
+
+
+        <div
+            class="evidence-list"
+            id="evidenceList"
+        ></div>
+
+    </section>
+
+
+
+    <footer>
+
+        Lumiq Intelligence Engine · Strategic analysis generated from
+        your submitted venture idea.
+
+    </footer>
+
+
+</main>
+
+
+
+<script>
+
+    /* ========================================================
+       LOCAL STORAGE
+    ======================================================== */
+
+    const savedAnalysis =
+        localStorage.getItem("lumiqAnalysis");
+
+
+    const savedVentureName =
+        localStorage.getItem("lumiqVentureName");
+
+
+    const savedVentureIdea =
+        localStorage.getItem("lumiqVentureIdea");
+
+
+    /* ========================================================
+       ELEMENTS
+    ======================================================== */
+
+    const nameElement =
+        document.getElementById("ventureName");
+
+
+    const ideaElement =
+        document.getElementById("ventureIdea");
+
+
+    const dateElement =
+        document.getElementById("reportDate");
+
+
+    const errorBox =
+        document.getElementById("errorBox");
+
+
+    /* ========================================================
+       DATE
+    ======================================================== */
+
+    dateElement.textContent =
+        new Date().toLocaleDateString(
+            "en-IN",
+            {
+                day: "numeric",
+                month: "long",
+                year: "numeric"
+            }
+        );
+
+
+    /* ========================================================
+       BASIC VENTURE INFORMATION
+    ======================================================== */
+
+    if (savedVentureName) {
+
+        nameElement.textContent =
+            savedVentureName;
+    }
+
+
+    if (savedVentureIdea) {
+
+        ideaElement.textContent =
+            savedVentureIdea;
+    }
+
+
+    /* ========================================================
+       HELPERS
+    ======================================================== */
+
+    function setText(id, value) {
+
+        const element =
+            document.getElementById(id);
+
+        if (!element) {
+            return;
+        }
+
+        if (
+            value === null ||
+            value === undefined ||
+            String(value).trim() === ""
+        ) {
+
+            element.textContent = "—";
+
+            return;
+        }
+
+        element.textContent =
+            String(value);
+    }
+
+
+    function safeList(value) {
+
+        if (Array.isArray(value)) {
+            return value;
+        }
+
+        if (
+            value === null ||
+            value === undefined ||
+            value === ""
+        ) {
+
+            return [];
+        }
+
+        return [value];
+    }
+
+
+    function setBar(id, score) {
+
+        const bar =
+            document.getElementById(id);
+
+        if (!bar) {
+            return;
+        }
+
+        const value =
+            Math.max(
+                0,
+                Math.min(
+                    100,
+                    Number(score) || 0
+                )
+            );
+
+        bar.style.width =
+            value + "%";
+    }
+
+
+    function escapeHtml(value) {
+
+        return String(value ?? "")
+            .replaceAll("&", "&amp;")
+            .replaceAll("<", "&lt;")
+            .replaceAll(">", "&gt;")
+            .replaceAll('"', "&quot;")
+            .replaceAll("'", "&#039;");
+    }
+
+
+    function escapeAttribute(value) {
+
+        return String(value ?? "")
+            .replaceAll("&", "&amp;")
+            .replaceAll('"', "&quot;")
+            .replaceAll("<", "&lt;")
+            .replaceAll(">", "&gt;");
+    }
+
+
+    /* ========================================================
+       GENERIC LIST RENDERER
+    ======================================================== */
+
+    function renderList(id, items) {
+
+        const element =
+            document.getElementById(id);
+
+        if (!element) {
+            return;
+        }
+
+        element.innerHTML = "";
+
+
+        const list =
+            safeList(items);
+
+
+        if (list.length === 0) {
+
+            const empty =
+                document.createElement("li");
+
+            empty.className =
+                "empty";
+
+            empty.textContent =
+                "No specific findings were returned.";
+
+            element.appendChild(
+                empty
+            );
+
+            return;
+        }
+
+
+        list.forEach(function(item) {
+
+            const li =
+                document.createElement("li");
+
+
+            if (
+                typeof item === "object" &&
+                item !== null
+            ) {
+
+                const title =
+                    item.title ||
+                    item.name ||
+                    item.risk ||
+                    item.claim ||
+                    "";
+
+
+                const description =
+                    item.description ||
+                    item.reason ||
+                    item.summary ||
+                    "";
+
+
+                if (title) {
+
+                    const titleElement =
+                        document.createElement("span");
+
+                    titleElement.className =
+                        "swot-item-title";
+
+                    titleElement.textContent =
+                        title;
+
+                    li.appendChild(
+                        titleElement
+                    );
+
+                }
+
+
+                if (description) {
+
+                    const descriptionElement =
+                        document.createElement("span");
+
+                    descriptionElement.className =
+                        "swot-item-description";
+
+                    descriptionElement.textContent =
+                        description;
+
+                    li.appendChild(
+                        descriptionElement
+                    );
+
+                }
+
+
+                if (!title && !description) {
+
+                    li.textContent =
+                        JSON.stringify(item);
+                }
+
+            }
+            else {
+
+                li.textContent =
+                    String(item);
+            }
+
+
+            element.appendChild(
+                li
+            );
+
+        });
+
+    }
+
+
+    /* ========================================================
+       SCORE LABELS
+    ======================================================== */
+
+    function scoreTitle(score) {
+
+        if (score >= 80) {
+            return "Strong Opportunity";
+        }
+
+        if (score >= 65) {
+            return "Promising Opportunity";
+        }
+
+        if (score >= 50) {
+            return "Moderate Opportunity";
+        }
+
+        if (score > 0) {
+            return "High Validation Risk";
+        }
+
+        return "Analysis Unavailable";
+    }
+
+
+    function scoreDescription(score) {
+
+        if (score >= 80) {
+
+            return "The available evidence indicates a strong opportunity, although important assumptions should still be validated before major investment.";
+
+        }
+
+
+        if (score >= 65) {
+
+            return "The venture shows promising signals, but several market or execution assumptions should be tested before building at scale.";
+
+        }
+
+
+        if (score >= 50) {
+
+            return "The venture has some positive signals, but meaningful uncertainties remain around demand, competition or business viability.";
+
+        }
+
+
+        if (score > 0) {
+
+            return "The current evidence suggests significant validation risk. The venture should be tested carefully before substantial investment.";
+
+        }
+
+
+        return "Lumiq could not complete the AI research for this venture.";
+    }
+
+
+    function recommendationTitle(score, recommendation) {
+
+        const text =
+            String(recommendation || "").toLowerCase();
+
+
+        if (
+            text.includes("proceed") &&
+            !text.includes("caution")
+        ) {
+
+            return "Proceed with focused execution.";
+        }
+
+
+        if (
+            text.includes("caution") ||
+            text.includes("validate") ||
+            score < 65
+        ) {
+
+            return "Validate the core assumptions first.";
+        }
+
+
+        return "Build with focused validation.";
+    }
+
+
+    /* ========================================================
+       LOAD ANALYSIS
+    ======================================================== */
+
+    if (!savedAnalysis) {
+
+        errorBox.classList.add(
+            "show"
+        );
+
+        errorBox.textContent =
+            "No Lumiq analysis was found. Please return to the Venture Workspace and analyze the idea again.";
+
+    }
+    else {
+
+        try {
+
+            const analysis =
+                JSON.parse(savedAnalysis);
+
+
+            console.log(
+                "Lumiq report data:",
+                analysis
+            );
+
+
+            /* =================================================
+               ERROR STATE
+            ================================================= */
+
+            if (analysis.error === true) {
+
+                errorBox.classList.add(
+                    "show"
+                );
+
+                errorBox.textContent =
+                    analysis.recommendation ||
+                    analysis.error_message ||
+                    "The AI analysis could not be completed.";
+
+            }
+
+
+            /* =================================================
+               FINAL SCORE
+            ================================================= */
+
+            const score =
+                Number(
+                    analysis.validation_score
+                ) || 0;
+
+
+            setText(
+                "validationScore",
+                score > 0
+                    ? Math.round(score)
+                    : "—"
+            );
+
+
+            setText(
+                "scoreTitle",
+                scoreTitle(score)
+            );
+
+
+            setText(
+                "scoreDescription",
+                scoreDescription(score)
+            );
+
+
+            setText(
+                "scoreBadge",
+                score > 0
+                    ? (
+                        score >= 65
+                            ? "Promising"
+                            : "Needs Validation"
+                    )
+                    : "Unavailable"
+            );
+
+
+            const scoreCircle =
+                document.getElementById(
+                    "scoreCircle"
+                );
+
+
+            if (scoreCircle) {
+
+                scoreCircle.style.setProperty(
+                    "--score-progress",
+                    Math.max(
+                        0,
+                        Math.min(
+                            100,
+                            score
+                        )
+                    ) + "%"
+                );
+
+            }
+
+
+            /* =================================================
+               MARKET DEMAND
+            ================================================= */
+
+            if (analysis.market_demand) {
+
+                const data =
+                    analysis.market_demand;
+
+
+                setText(
+                    "marketScore",
+                    data.score
+                );
+
+
+                setText(
+                    "marketStatus",
+                    data.status
+                );
+
+
+                setBar(
+                    "marketBar",
+                    data.score
+                );
+
+
+                setText(
+                    "signalMarket",
+                    data.summary
+                );
+
+
+                setText(
+                    "signalMarketTag",
+                    data.status
+                );
+
+            }
+
+
+            /* =================================================
+               COMPETITION
+            ================================================= */
+
+            if (analysis.competition) {
+
+                const data =
+                    analysis.competition;
+
+
+                setText(
+                    "competitionScore",
+                    data.score
+                );
+
+
+                setText(
+                    "competitionStatus",
+                    data.status
+                );
+
+
+                setBar(
+                    "competitionBar",
+                    data.score
+                );
+
+
+                setText(
+                    "signalCompetition",
+                    data.summary
+                );
+
+
+                setText(
+                    "signalCompetitionTag",
+                    data.status
+                );
+
+            }
+
+
+            /* =================================================
+               DIFFERENTIATION
+            ================================================= */
+
+            if (analysis.differentiation) {
+
+                const data =
+                    analysis.differentiation;
+
+
+                setText(
+                    "differentiationScore",
+                    data.score
+                );
+
+
+                setText(
+                    "differentiationStatus",
+                    data.status
+                );
+
+
+                setBar(
+                    "differentiationBar",
+                    data.score
+                );
+
+
+                setText(
+                    "signalDifferentiation",
+                    data.summary
+                );
+
+
+                setText(
+                    "signalDifferentiationTag",
+                    data.status
+                );
+
+            }
+
+
+            /* =================================================
+               BUSINESS VIABILITY
+            ================================================= */
+
+            if (analysis.business_viability) {
+
+                const data =
+                    analysis.business_viability;
+
+
+                setText(
+                    "viabilityScore",
+                    data.score
+                );
+
+
+                setText(
+                    "viabilityStatus",
+                    data.status
+                );
+
+
+                setBar(
+                    "viabilityBar",
+                    data.score
+                );
+
+            }
+
+
+            /* =================================================
+               MARKET OPPORTUNITY
+            ================================================= */
+
+            if (analysis.market_opportunity) {
+
+                const data =
+                    analysis.market_opportunity;
+
+
+                setText(
+                    "opportunityScore",
+                    data.score
+                );
+
+
+                setText(
+                    "opportunityStatus",
+                    data.status
+                );
+
+
+                setBar(
+                    "opportunityBar",
+                    data.score
+                );
+
+            }
+
+
+            /* =================================================
+               VENTURE OVERVIEW
+            ================================================= */
+
+            const overview =
+                analysis.venture_overview ||
+                {};
+
+
+            setText(
+                "overviewWhat",
+                overview.what_it_is ||
+                overview.description
+            );
+
+
+            setText(
+                "overviewProblem",
+                overview.problem_solved ||
+                overview.problem
+            );
+
+
+            setText(
+                "overviewUsers",
+                overview.target_users ||
+                overview.target_customers
+            );
+
+
+            setText(
+                "overviewHow",
+                overview.how_it_works ||
+                overview.business_model
+            );
+
+
+            setText(
+                "overviewValue",
+                overview.value_proposition ||
+                overview.value
+            );
+
+
+            /* =================================================
+               MARKET INTELLIGENCE
+            ================================================= */
+
+            const market =
+                analysis.market_intelligence ||
+                {};
+
+
+            setText(
+                "marketSummary",
+                market.summary
+            );
+
+
+            renderList(
+                "demandSignals",
+                market.demand_signals
+            );
+
+
+            renderList(
+                "marketTrends",
+                market.market_trends
+            );
+
+
+            renderList(
+                "targetCustomers",
+                market.target_customers
+            );
+
+
+            renderList(
+                "barriers",
+                market.barriers_to_entry
+            );
+
+
+            /* =================================================
+               COMPETITIVE LANDSCAPE
+            ================================================= */
+
+            const competition =
+                analysis.competitive_landscape ||
+                {};
+
+
+            const competitorList =
+                document.getElementById(
+                    "competitorList"
+                );
+
+
+            if (competitorList) {
+
+                competitorList.innerHTML = "";
+
+            }
+
+
+            const competitors =
+                Array.isArray(
+                    competition.direct_competitors
+                )
+                    ? competition.direct_competitors
+                    : [];
+
+
+            if (
+                competitorList &&
+                competitors.length === 0
+            ) {
+
+                competitorList.innerHTML =
+                    '<p class="empty">No direct competitors were returned by the research.</p>';
+
+            }
+            else if (competitorList) {
+
+                competitors.forEach(
+                    function(competitor) {
+
+                        const card =
+                            document.createElement(
+                                "div"
+                            );
+
+
+                        card.className =
+                            "competitor";
+
+
+                        const name =
+                            competitor.name ||
+                            competitor.company ||
+                            "Unnamed competitor";
+
+
+                        const description =
+                            competitor.description ||
+                            competitor.summary ||
+                            "No description provided.";
+
+
+                        const strength =
+                            competitor.strength ||
+                            competitor.advantage ||
+                            "Not specified";
+
+
+                        const weakness =
+                            competitor.weakness ||
+                            competitor.gap ||
+                            "Not specified";
+
+
+                        card.innerHTML = `
+
+                            <div class="competitor-header">
+
+                                <span class="competitor-name">
+
+                                    ${escapeHtml(name)}
+
+                                </span>
+
+                                <span class="competitor-type">
+
+                                    Direct competitor
+
+                                </span>
+
+                            </div>
+
+
+                            <p>
+
+                                ${escapeHtml(description)}
+
+                            </p>
+
+
+                            <div class="competitor-meta">
+
+                                <div>
+
+                                    Strength
+
+                                    <strong>
+
+                                        ${escapeHtml(strength)}
+
+                                    </strong>
+
+                                </div>
+
+
+                                <div>
+
+                                    Weakness
+
+                                    <strong>
+
+                                        ${escapeHtml(weakness)}
+
+                                    </strong>
+
+                                </div>
+
+                            </div>
+
+                        `;
+
+
+                        competitorList.appendChild(
+                            card
+                        );
+
+                    }
+                );
+
+            }
+
+
+            renderList(
+                "indirectCompetitors",
+                competition.indirect_competitors
+            );
+
+
+            renderList(
+                "competitiveAdvantages",
+                competition.competitive_advantages
+            );
+
+
+            renderList(
+                "competitiveGaps",
+                competition.competitive_gaps
+            );
+
+
+            /* =================================================
+               SWOT
+            ================================================= */
+
+            const swot =
+                analysis.swot ||
+                {};
+
+
+            renderList(
+                "strengthsList",
+                swot.strengths
+            );
+
+
+            renderList(
+                "weaknessesList",
+                swot.weaknesses
+            );
+
+
+            renderList(
+                "opportunitiesList",
+                swot.opportunities
+            );
+
+
+            renderList(
+                "threatsList",
+                swot.threats
+            );
+
+
+            /* =================================================
+               RISKS
+            ================================================= */
+
+            const riskList =
+                document.getElementById(
+                    "riskList"
+                );
+
+
+            if (riskList) {
+
+                riskList.innerHTML = "";
+
+            }
+
+
+            const risks =
+                Array.isArray(
+                    analysis.risks
+                )
+                    ? analysis.risks
+                    : [];
+
+
+            if (
+                riskList &&
+                risks.length === 0
+            ) {
+
+                riskList.innerHTML =
+                    '<p class="empty">No specific risks were returned.</p>';
+
+            }
+            else if (riskList) {
+
+                risks.forEach(
+                    function(risk) {
+
+                        const card =
+                            document.createElement(
+                                "div"
+                            );
+
+
+                        card.className =
+                            "risk";
+
+
+                        if (
+                            typeof risk === "object" &&
+                            risk !== null
+                        ) {
+
+                            const riskName =
+                                risk.risk ||
+                                risk.title ||
+                                risk.name ||
+                                "Unnamed risk";
+
+
+                            const reason =
+                                risk.reason ||
+                                risk.description ||
+                                "No additional explanation provided.";
+
+
+                            const severity =
+                                risk.severity ||
+                                "Medium";
+
+
+                            const severityClass =
+                                String(
+                                    severity
+                                )
+                                .toLowerCase();
+
+
+                            card.innerHTML = `
+
+                                <div>
+
+                                    <strong>
+
+                                        ${escapeHtml(
+                                            riskName
+                                        )}
+
+                                    </strong>
+
+                                    <p>
+
+                                        ${escapeHtml(
+                                            reason
+                                        )}
+
+                                    </p>
+
+                                </div>
+
+
+                                <span
+                                    class="severity ${escapeHtml(
+                                        severityClass
+                                    )}"
+                                >
+
+                                    ${escapeHtml(
+                                        severity
+                                    )}
+
+                                </span>
+
+                            `;
+
+                        }
+                        else {
+
+                            card.innerHTML = `
+
+                                <div>
+
+                                    <strong>
+
+                                        ${escapeHtml(
+                                            String(risk)
+                                        )}
+
+                                    </strong>
+
+                                </div>
+
+
+                                <span class="severity medium">
+
+                                    Medium
+
+                                </span>
+
+                            `;
+
+                        }
+
+
+                        riskList.appendChild(
+                            card
+                        );
+
+                    }
+                );
+
+            }
+
+
+            /* =================================================
+               RECOMMENDATION
+            ================================================= */
+
+            const recommendation =
+                analysis.recommendation ||
+                "";
+
+
+            setText(
+                "recommendationText",
+                recommendation
+            );
+
+
+            setText(
+                "recommendationTitle",
+                recommendationTitle(
+                    score,
+                    recommendation
+                )
+            );
+
+
+            /* =================================================
+               NEXT MOVES
+            ================================================= */
+
+            const nextMoves =
+                document.getElementById(
+                    "nextMoves"
+                );
+
+
+            if (nextMoves) {
+
+                nextMoves.innerHTML = "";
+
+            }
+
+
+            const moves =
+                Array.isArray(
+                    analysis.recommended_next_moves
+                )
+                    ? analysis.recommended_next_moves
+                    : [];
+
+
+            if (
+                nextMoves &&
+                moves.length === 0
+            ) {
+
+                nextMoves.innerHTML =
+                    '<p class="empty">No next moves were returned.</p>';
+
+            }
+            else if (nextMoves) {
+
+                moves.forEach(
+                    function(move, index) {
+
+                        const card =
+                            document.createElement(
+                                "div"
+                            );
+
+
+                        card.className =
+                            "next";
+
+
+                        let moveText;
+
+
+                        if (
+                            typeof move === "object" &&
+                            move !== null
+                        ) {
+
+                            moveText =
+                                move.action ||
+                                move.title ||
+                                move.description ||
+                                JSON.stringify(move);
+
+                        }
+                        else {
+
+                            moveText =
+                                String(move);
+                        }
+
+
+                        card.innerHTML = `
+
+                            <span class="next-number">
+
+                                ${String(
+                                    index + 1
+                                ).padStart(2, "0")}
+
+                            </span>
+
+
+                            <div>
+
+                                <strong>
+
+                                    ${escapeHtml(
+                                        moveText
+                                    )}
+
+                                </strong>
+
+
+                                <p>
+
+                                    Recommended action based on
+                                    the Lumiq validation.
+
+                                </p>
+
+                            </div>
+
+                        `;
+
+
+                        nextMoves.appendChild(
+                            card
+                        );
+
+                    }
+                );
+
+            }
+
+
+            /* =================================================
+               EVIDENCE
+            ================================================= */
+
+            const evidenceList =
+                document.getElementById(
+                    "evidenceList"
+                );
+
+
+            if (evidenceList) {
+
+                evidenceList.innerHTML = "";
+
+            }
+
+
+            const evidence =
+                Array.isArray(
+                    analysis.evidence
+                )
+                    ? analysis.evidence
+                    : [];
+
+
+            if (
+                evidenceList &&
+                evidence.length === 0
+            ) {
+
+                evidenceList.innerHTML =
+                    '<p class="empty">No source evidence was returned by the research process.</p>';
+
+            }
+            else if (evidenceList) {
+
+                evidence.forEach(
+                    function(item) {
+
+                        const card =
+                            document.createElement(
+                                "div"
+                            );
+
+
+                        card.className =
+                            "evidence";
+
+
+                        if (
+                            typeof item === "string"
+                        ) {
+
+                            card.innerHTML = `
+
+                                <strong>
+
+                                    Research finding
+
+                                </strong>
+
+                                <span>
+
+                                    ${escapeHtml(item)}
+
+                                </span>
+
+                            `;
+
+                            evidenceList.appendChild(
+                                card
+                            );
+
+                            return;
+                        }
+
+
+                        const claim =
+                            item.claim ||
+                            item.title ||
+                            "Research finding";
+
+
+                        const source =
+                            item.source ||
+                            "Source not specified";
+
+
+                        const url =
+                            item.url ||
+                            "";
+
+
+                        card.innerHTML = `
+
+                            <strong>
+
+                                ${escapeHtml(
+                                    claim
+                                )}
+
+                            </strong>
+
+
+                            <span>
+
+                                ${escapeHtml(
+                                    source
+                                )}
+
+                            </span>
+
+
+                            ${
+                                url
+                                    ? `
+
+                                        <a
+                                            href="${escapeAttribute(url)}"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+
+                                            ${escapeHtml(url)}
+
+                                        </a>
+
+                                      `
+                                    : ""
+                            }
+
+                        `;
+
+
+                        evidenceList.appendChild(
+                            card
+                        );
+
+                    }
+                );
+
+            }
+
+
+        }
+        catch (error) {
+
+            console.error(
+                "Could not read Lumiq analysis:",
+                error
+            );
+
+
+            errorBox.classList.add(
+                "show"
+            );
+
+
+            errorBox.textContent =
+                "Lumiq received analysis data, but the report could not read it correctly. Check the browser console for details.";
+
+        }
+
+    }
+
+/* ========================================================
+   DOWNLOAD PDF
+======================================================== */
+
+const downloadPdfButton = document.getElementById("downloadPdfButton");
+
+downloadPdfButton.addEventListener("click", async function () {
+
+    const ventureId = localStorage.getItem("lumiqVentureId");
+
+    if (!ventureId) {
+        alert("Venture ID not found. Please generate the report again.");
+        return;
+    }
+
+    try {
+
+        downloadPdfButton.disabled = true;
+        downloadPdfButton.textContent = "Preparing PDF...";
+
+        const response = await fetch(
+            `http://127.0.0.1:8000/api/venture/${ventureId}/pdf`
+        );
+
+        if (!response.ok) {
+            throw new Error("Unable to generate PDF. Please try again.");
+        }
+
+        const pdfBlob = await response.blob();
+
+        const pdfUrl = URL.createObjectURL(pdfBlob);
+
+        const downloadLink = document.createElement("a");
+
+        const ventureName =
+            localStorage.getItem("lumiqVentureName") || "Lumiq_Report";
+
+        const safeName = ventureName.replace(/[^a-z0-9_-]/gi, "_");
+
+        downloadLink.href = pdfUrl;
+        downloadLink.download = safeName + "_Report.pdf";
+
+        document.body.appendChild(downloadLink);
+        downloadLink.click();
+        downloadLink.remove();
+
+        URL.revokeObjectURL(pdfUrl);
+
+    }
+    catch (error) {
+
+        console.error("PDF Download Error:", error);
+
+        alert(error.message);
+
+    }
+    finally {
+
+        downloadPdfButton.disabled = false;
+        downloadPdfButton.textContent = "↓ Download PDF";
+
+    }
+
+});
+
+
+
+    /* ========================================================
+       THEME
+    ======================================================== */
+
+    const themeToggle =
+        document.getElementById(
+            "themeToggle"
+        );
+
+
+    function updateThemeButton() {
+
+        const isLight =
+            document.body.classList.contains(
+                "light-theme"
+            );
+
+
+        themeToggle.textContent =
+            isLight
+                ? "☾"
+                : "☼";
+
+
+        themeToggle.title =
+            isLight
+                ? "Switch to dark mode"
+                : "Switch to light mode";
+
+    }
+
+
+    const savedTheme =
+        localStorage.getItem(
+            "lumiqTheme"
+        );
+
+
+    if (
+        savedTheme === "light"
+    ) {
+
+        document.body.classList.add(
+            "light-theme"
+        );
+
+    }
+
+
+    updateThemeButton();
+
+
+    themeToggle.addEventListener(
+        "click",
+        function() {
+
+            document.body.classList.toggle(
+                "light-theme"
+            );
+
+
+            const theme =
+                document.body.classList.contains(
+                    "light-theme"
+                )
+                    ? "light"
+                    : "dark";
+
+
+            localStorage.setItem(
+                "lumiqTheme",
+                theme
+            );
+
+
+            updateThemeButton();
+
+        }
+    );
+
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,546 @@
+/* =====================================================
+   LUMIQ — AI INSIGHTS
+===================================================== */
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.insights-intro {
+    position: relative;
+    overflow: hidden;
+}
+
+.insights-intro::after {
+    content: "";
+
+    position: absolute;
+
+    width: 320px;
+    height: 320px;
+
+    right: -100px;
+    top: -150px;
+
+    border-radius: 50%;
+
+    background: rgba(124, 58, 237, 0.10);
+
+    filter: blur(80px);
+
+    pointer-events: none;
+}
+
+
+/* =====================================================
+   STATISTICS
+===================================================== */
+
+.insights-stats {
+    margin-bottom: 22px;
+}
+
+.insight-stat-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.insight-stat-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(170, 181, 255, 0.25);
+}
+
+.status-ready {
+    color: #86efac !important;
+    font-size: 27px !important;
+    letter-spacing: 1px;
+}
+
+
+/* =====================================================
+   FEATURED INSIGHT
+===================================================== */
+
+.featured-insight {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 22px;
+
+    background:
+        linear-gradient(
+            120deg,
+            rgba(124, 58, 237, 0.08),
+            rgba(37, 99, 235, 0.035)
+        );
+}
+
+.featured-insight::before {
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    right: -70px;
+    bottom: -120px;
+
+    border-radius: 50%;
+
+    background: rgba(6, 182, 212, 0.08);
+
+    filter: blur(50px);
+
+    pointer-events: none;
+}
+
+.featured-content {
+    position: relative;
+    max-width: 900px;
+}
+
+.insight-badge {
+    display: inline-flex;
+
+    padding: 7px 12px;
+    margin-bottom: 15px;
+
+    border-radius: 20px;
+
+    background: rgba(170, 181, 255, 0.10);
+
+    border: 1px solid rgba(170, 181, 255, 0.18);
+
+    color: #aab5ff;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    letter-spacing: 1.5px;
+}
+
+.featured-content h2 {
+    margin: 0 0 12px;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 25px;
+
+    font-weight: 600;
+}
+
+.featured-content p {
+    margin: 0;
+
+    max-width: 850px;
+
+    color: #cbd5e1;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   INSIGHT CARDS
+===================================================== */
+
+.insight-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 18px;
+
+    margin-bottom: 22px;
+}
+
+.insight-card {
+    position: relative;
+
+    overflow: hidden;
+
+    min-height: 250px;
+
+    transition: 0.3s ease;
+}
+
+.insight-card:hover {
+    transform: translateY(-4px);
+
+    border-color: rgba(255, 255, 255, 0.14);
+}
+
+
+/* =====================================================
+   INSIGHT CARD ICONS
+===================================================== */
+
+.insight-card-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+
+    font-size: 19px;
+
+    font-weight: 600;
+}
+
+.opportunity-icon {
+    background: rgba(34, 197, 94, 0.10);
+    color: #16a34a;
+}
+
+.strategy-icon {
+    background: rgba(124, 58, 237, 0.12);
+    color: #7c3aed;
+}
+
+.risk-icon {
+    background: rgba(245, 158, 11, 0.10);
+    color: #d97706;
+}
+
+
+
+/* =====================================================
+   INSIGHT CARD TEXT
+===================================================== */
+
+.insight-card h3 {
+    margin: 0 0 12px;
+    font-family: "Poppins", sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    color: #ffffff !important;
+}
+
+.insight-card > p:not(.panel-label) {
+    margin: 0 0 22px;
+    color: #cbd5e1 !important;
+    font-size: 14px;
+    line-height: 1.8;
+    opacity: 1;
+}
+
+.insight-card .panel-label {
+    color: #aab5ff !important;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+}
+
+.insight-card-tag {
+    display: inline-flex;
+    padding: 5px 10px;
+    border-radius: 15px;
+    background: rgba(170, 181, 255, 0.12);
+    color: #aab5ff !important;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* LIGHT MODE */
+
+body.light-mode .insight-card h3 {
+    color: #172033 !important;
+}
+
+body.light-mode .insight-card > p:not(.panel-label) {
+    color: #475569 !important;
+}
+
+body.light-mode .insight-card .panel-label {
+    color: #4f46e5 !important;
+}
+
+body.light-mode .insight-card-tag {
+    background: rgba(79, 70, 229, 0.09);
+    color: #4f46e5 !important;
+}
+
+
+/* =====================================================
+   VENTURE SIGNALS
+===================================================== */
+
+.venture-signals {
+    margin-bottom: 30px;
+}
+
+#ventureSignals {
+    display: flex;
+    flex-direction: column;
+}
+
+.signal-row {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        120px
+        90px;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 19px 5px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+    transition: 0.25s ease;
+}
+
+.signal-row:last-child {
+    border-bottom: none;
+}
+
+.signal-row:hover {
+    background: rgba(255, 255, 255, 0.02);
+
+    transform: translateX(3px);
+}
+
+
+/* =====================================================
+   SIGNAL INFO
+===================================================== */
+
+.signal-info {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    min-width: 0;
+}
+
+.signal-icon {
+    width: 42px;
+    height: 42px;
+
+    min-width: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(37, 99, 235, 0.15),
+            rgba(124, 58, 237, 0.15)
+        );
+
+    color: #aab5ff;
+
+    font-family: "Poppins", sans-serif;
+
+    font-weight: 600;
+}
+
+.signal-info strong {
+    display: block;
+
+    margin-bottom: 4px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+.signal-info span {
+    display: block;
+
+    max-width: 650px;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+    color: #cbd5e1;
+
+    font-size: 11px;
+
+    opacity: 0.65;
+}
+
+
+/* =====================================================
+   SIGNAL STATUS
+===================================================== */
+
+.signal-status {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: fit-content;
+
+    padding: 6px 11px;
+
+    border-radius: 18px;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.5px;
+}
+
+.signal-status.positive {
+    background: rgba(34, 197, 94, 0.10);
+    color: #86efac;
+}
+
+.signal-status.attention {
+    background: rgba(245, 158, 11, 0.10);
+    color: #fbbf24;
+}
+
+.signal-status.risk {
+    background: rgba(239, 68, 68, 0.10);
+    color: #fca5a5;
+}
+
+.signal-status.neutral {
+    background: rgba(255, 255, 255, 0.06);
+    color: #cbd5e1;
+}
+
+
+/* =====================================================
+   SIGNAL SCORE
+===================================================== */
+
+.signal-score {
+    text-align: right;
+}
+
+.signal-score strong {
+    font-family: "Poppins", sans-serif;
+
+    font-size: 20px;
+
+    font-weight: 600;
+}
+
+.signal-score span {
+    color: #cbd5e1;
+
+    font-size: 10px;
+
+    opacity: 0.6;
+}
+
+
+/* =====================================================
+   EMPTY / LOADING
+===================================================== */
+
+#ventureSignals .loading-message,
+#ventureSignals .empty-state {
+    padding: 50px 20px;
+
+    text-align: center;
+
+    color: #cbd5e1;
+}
+
+#ventureSignals .empty-state h3 {
+    margin-bottom: 10px;
+
+    color: #ffffff;
+
+    font-family: "Poppins", sans-serif;
+}
+
+#ventureSignals .empty-state p {
+    max-width: 500px;
+
+    margin: 0 auto 22px;
+
+    color: #cbd5e1;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .insight-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 800px) {
+
+    .signal-row {
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+    }
+
+    .signal-score {
+        text-align: left;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .featured-content h2 {
+        font-size: 21px;
+    }
+
+    .featured-content p {
+        font-size: 14px;
+    }
+
+}
+/* CLICKABLE VENTURE SIGNALS */
+
+.signal-row {
+    cursor: pointer;
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.signal-row:hover {
+    background: rgba(170, 181, 255, 0.07);
+    transform: translateX(4px);
+}
+
+.signal-row:focus-visible {
+    outline: 2px solid #aab5ff;
+    outline-offset: 3px;
+}

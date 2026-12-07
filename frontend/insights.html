@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Lumiq — AI Insights</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Lumiq CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/insights.css">
+
+</head>
+
+
+<body class="dashboard-page insights-page">
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+        <!-- Brand -->
+
+        <div class="dashboard-brand">
+
+            <div class="dashboard-logo">
+                ◉
+            </div>
+
+            <span>
+                Lumiq
+            </span>
+
+        </div>
+
+
+        <!-- Navigation -->
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-section-title">
+                WORKSPACE
+            </p>
+
+
+            <a href="dashboard.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    ⌂
+                </span>
+
+                <span>
+                    Overview
+                </span>
+
+            </a>
+
+
+            <a href="ventures.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    ◈
+                </span>
+
+                <span>
+                    My Ventures
+                </span>
+
+            </a>
+
+
+            <a href="venture.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    ＋
+                </span>
+
+                <span>
+                    New Venture
+                </span>
+
+            </a>
+
+
+            <p class="nav-section-title second">
+                INTELLIGENCE
+            </p>
+
+
+            <a href="reports.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    ◇
+                </span>
+
+                <span>
+                    Reports
+                </span>
+
+            </a>
+
+
+            <a href="insights.html"
+               class="sidebar-link active">
+
+                <span class="sidebar-icon">
+                    ✦
+                </span>
+
+                <span>
+                    Insights
+                </span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- =================================================
+             SIDEBAR BOTTOM
+        ================================================== -->
+
+        <div class="sidebar-bottom">
+
+
+            <!-- Theme Button -->
+
+            <button
+                class="theme-toggle"
+                id="themeToggle"
+                type="button">
+
+                <span id="themeIcon">
+                    ☀
+                </span>
+
+                <span id="themeText">
+                    Light Mode
+                </span>
+
+            </button>
+
+
+            <!-- Settings -->
+
+            <a href="settings.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+
+            <!-- User -->
+
+            <div class="user-mini">
+
+                <div class="user-avatar">
+                    A
+                </div>
+
+
+                <div class="user-info">
+
+                    <strong>
+                        Founder
+                    </strong>
+
+                    <span>
+                        Demo Account
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- =================================================
+             TOPBAR
+        ================================================== -->
+
+        <header class="dashboard-topbar">
+
+            <div>
+
+                <p class="breadcrumb">
+                    INTELLIGENCE / AI INSIGHTS
+                </p>
+
+                <h1>
+                    AI Insights
+                </h1>
+
+            </div>
+
+
+            <a href="venture.html"
+               class="topbar-new">
+
+                + New Venture
+
+            </a>
+
+        </header>
+
+
+
+        <!-- =================================================
+             INTRO
+        ================================================== -->
+
+        <section class="welcome-section insights-intro">
+
+            <div>
+
+                <p class="welcome-label">
+                    LUMIQ INTELLIGENCE ENGINE
+                </p>
+
+
+                <h2>
+                    Intelligence behind your ideas.
+                </h2>
+
+
+                <p>
+                    Discover strategic opportunities,
+                    risks, and recommendations generated
+                    from your startup validation data.
+                </p>
+
+            </div>
+
+
+            <div class="workspace-status">
+
+                <span class="status-dot"></span>
+
+                AI Engine Active
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             STATISTICS
+        ================================================== -->
+
+        <section class="stats-grid insights-stats">
+
+
+            <!-- TOTAL INSIGHTS -->
+
+            <div class="stat-card insight-stat-card">
+
+                <div class="stat-top">
+
+                    <span>
+                        AI Insights
+                    </span>
+
+                    <span class="stat-icon">
+                        ✦
+                    </span>
+
+                </div>
+
+
+                <strong id="insightCount">
+                    00
+                </strong>
+
+
+                <p>
+                    Strategic opportunities identified
+                </p>
+
+            </div>
+
+
+
+            <!-- LATEST SCORE -->
+
+            <div class="stat-card insight-stat-card">
+
+                <div class="stat-top">
+
+                    <span>
+                        Latest Venture Score
+                    </span>
+
+                    <span class="stat-icon">
+                        ◈
+                    </span>
+
+                </div>
+
+
+                <strong id="latestScore">
+                    —
+                </strong>
+
+
+                <p>
+                    Based on your latest validation
+                </p>
+
+            </div>
+
+
+
+            <!-- INTELLIGENCE STATUS -->
+
+            <div class="stat-card insight-stat-card">
+
+                <div class="stat-top">
+
+                    <span>
+                        Intelligence Status
+                    </span>
+
+                    <span class="stat-icon">
+                        ✓
+                    </span>
+
+                </div>
+
+
+                <strong class="status-ready">
+                    READY
+                </strong>
+
+
+                <p>
+                    Lumiq AI is monitoring your ventures
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             LATEST INSIGHT
+        ================================================== -->
+
+        <section class="panel featured-insight">
+
+            <div class="panel-header">
+
+                <div>
+
+                    <p class="panel-label">
+                        LATEST RECOMMENDATION
+                    </p>
+
+
+                    <h3>
+                        Lumiq has something to tell you
+                    </h3>
+
+                </div>
+
+
+                <span class="insight-symbol">
+                    ✦
+                </span>
+
+            </div>
+
+
+            <div class="featured-content">
+
+                <div class="insight-badge">
+                    OPPORTUNITY DETECTED
+                </div>
+
+
+                <h2 id="latestInsightTitle">
+                    Analyzing your ventures...
+                </h2>
+
+
+                <p id="latestInsightText">
+                    Lumiq is retrieving the latest
+                    strategic recommendation from your
+                    validation history.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             INSIGHT CARDS
+        ================================================== -->
+
+        <section class="insight-grid">
+
+
+            <!-- OPPORTUNITY -->
+
+            <div class="panel insight-card"
+     onclick="openInsightDetails('opportunity')">
+
+                <div class="insight-card-icon opportunity-icon">
+                    ↗
+                </div>
+
+
+                <p class="panel-label">
+                    OPPORTUNITY
+                </p>
+
+
+                <h3>
+                    Find your niche
+                </h3>
+
+
+                <p>
+                    Strong startup ideas often become
+                    more defensible when they focus on
+                    a specific underserved audience.
+                </p>
+
+
+                <span class="insight-card-tag">
+                    GROWTH
+                </span>
+
+            </div>
+
+
+
+            <!-- STRATEGY -->
+
+            <div class="panel insight-card"
+     onclick="openInsightDetails('strategy')">
+
+                <div class="insight-card-icon strategy-icon">
+                    ◇
+                </div>
+
+
+                <p class="panel-label">
+                    STRATEGY
+                </p>
+
+
+                <h3>
+                    Validate before scaling
+                </h3>
+
+
+                <p>
+                    Use customer feedback and market
+                    signals before investing heavily
+                    in product development.
+                </p>
+
+
+                <span class="insight-card-tag">
+                    STRATEGIC
+                </span>
+
+            </div>
+
+
+
+            <!-- RISK -->
+
+            <div class="panel insight-card"
+     onclick="openInsightDetails('risk')">
+
+                <div class="insight-card-icon risk-icon">
+                    !
+                </div>
+
+
+                <p class="panel-label">
+                    RISK SIGNAL
+                </p>
+
+
+                <h3>
+                    Watch the competition
+                </h3>
+
+
+                <p>
+                    A strong market opportunity can
+                    still become difficult if existing
+                    players already dominate the space.
+                </p>
+
+
+                <span class="insight-card-tag">
+                    ATTENTION
+                </span>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             VENTURE SIGNALS
+        ================================================== -->
+
+        <section class="panel venture-signals">
+
+            <div class="panel-header">
+
+                <div>
+
+                    <p class="panel-label">
+                        VENTURE SIGNALS
+                    </p>
+
+
+                    <h3>
+                        Intelligence across your ventures
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div id="ventureSignals">
+
+                <div class="loading-message">
+                    Loading venture intelligence...
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+
+        async function loadInsights() {
+
+            console.log(
+                "Loading Lumiq AI insights..."
+            );
+
+
+            const signalsContainer =
+                document.getElementById(
+                    "ventureSignals"
+                );
+
+
+            try {
+
+                const response =
+                    await fetch(
+                        "http://127.0.0.1:8000/api/venture/history"
+                    );
+
+
+                console.log(
+                    "Insights response:",
+                    response.status
+                );
+
+
+                const data =
+                    await response.json();
+
+
+                console.log(
+                    "Insights data:",
+                    data
+                );
+
+
+                if (!data.success) {
+
+                    throw new Error(
+                        "Backend returned unsuccessful response"
+                    );
+
+                }
+
+
+                /* =========================================
+                   TOTAL AI INSIGHTS
+                ========================================= */
+
+                document.getElementById(
+                    "insightCount"
+                ).textContent =
+                    String(
+                        data.ai_insights_count || 0
+                    ).padStart(
+                        2,
+                        "0"
+                    );
+
+
+                /* =========================================
+                   LATEST VENTURE SCORE
+                ========================================= */
+
+                if (
+                    data.ventures &&
+                    data.ventures.length > 0
+                ) {
+
+                    const latest =
+                        data.ventures[0];
+
+
+                    document.getElementById(
+                        "latestScore"
+                    ).textContent =
+                        latest.score !== null &&
+                        latest.score !== undefined
+                            ? latest.score
+                            : "—";
+
+                }
+
+
+                /* =========================================
+                   LATEST INSIGHT
+                ========================================= */
+
+                const latestInsight =
+                    data.latest_insight;
+
+
+                if (latestInsight) {
+
+                    document.getElementById(
+                        "latestInsightTitle"
+                    ).textContent =
+                        "Strategic Recommendation";
+
+
+                    document.getElementById(
+                        "latestInsightText"
+                    ).textContent =
+                        latestInsight;
+
+                }
+
+                else {
+
+                    document.getElementById(
+                        "latestInsightTitle"
+                    ).textContent =
+                        "No strategic insight yet";
+
+
+                    document.getElementById(
+                        "latestInsightText"
+                    ).textContent =
+                        "Validate a startup idea to generate AI-powered strategic insights.";
+
+                }
+
+
+                /* =========================================
+                   VENTURE SIGNALS
+                ========================================= */
+
+                if (
+                    !data.ventures ||
+                    data.ventures.length === 0
+                ) {
+
+                    signalsContainer.innerHTML = `
+
+                        <div class="empty-state">
+
+                            <h3>
+                                No venture signals yet
+                            </h3>
+
+                            <p>
+                                Validate your first startup
+                                idea to begin generating
+                                AI intelligence.
+                            </p>
+
+                            <a
+                                href="venture.html"
+                                class="topbar-new">
+
+                                + Create Venture
+
+                            </a>
+
+                        </div>
+
+                    `;
+
+                    return;
+
+                }
+
+
+                signalsContainer.innerHTML = "";
+
+
+                data.ventures.forEach(
+                    function(venture) {
+
+                        const firstLetter =
+                            venture.name
+                                ? venture.name
+                                    .charAt(0)
+                                    .toUpperCase()
+                                : "?";
+
+
+                        const score =
+                            venture.score !== null &&
+                            venture.score !== undefined
+                                ? venture.score
+                                : "—";
+
+
+                        let signalClass =
+                            "neutral";
+
+
+                        let signalText =
+                            "MONITOR";
+
+
+                        if (
+                            Number(score) >= 70
+                        ) {
+
+                            signalClass =
+                                "positive";
+
+                            signalText =
+                                "STRONG";
+
+                        }
+
+                        else if (
+                            Number(score) >= 50
+                        ) {
+
+                            signalClass =
+                                "attention";
+
+                            signalText =
+                                "PROMISING";
+
+                        }
+
+                        else {
+
+                            signalClass =
+                                "risk";
+
+                            signalText =
+                                "REVIEW";
+
+                        }
+
+
+                        const row =
+                            document.createElement(
+                                "div"
+                            );
+
+
+                        row.className =
+                            "signal-row";
+                        // Make venture signal clickable
+
+row.style.cursor = "pointer";
+
+row.setAttribute("role", "link");
+row.setAttribute("tabindex", "0");
+
+row.addEventListener("click", function () {
+
+    window.location.href =
+        `venture_details.html?id=${venture.id}`;
+
+});
+
+row.addEventListener("keydown", function (event) {
+
+    if (
+        event.key === "Enter" ||
+        event.key === " "
+    ) {
+
+        event.preventDefault();
+
+        window.location.href =
+            `venture_details.html?id=${venture.id}`;
+
+    }
+
+});
+
+
+                        row.innerHTML = `
+
+                            <div class="signal-info">
+
+                                <div class="signal-icon">
+                                    ${firstLetter}
+                                </div>
+
+
+                                <div>
+
+                                    <strong>
+                                        ${venture.name}
+                                    </strong>
+
+
+                                    <span>
+                                        ${venture.idea}
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="signal-status ${signalClass}">
+
+                                ${signalText}
+
+                            </div>
+
+
+                            <div class="signal-score">
+
+                                <strong>
+                                    ${score}
+                                </strong>
+
+                                <span>
+                                    /100
+                                </span>
+
+                            </div>
+
+                        `;
+
+
+                        signalsContainer.appendChild(
+                            row
+                        );
+
+                    }
+                );
+
+            }
+
+
+            catch (error) {
+
+                console.error(
+                    "Could not load insights:",
+                    error
+                );
+
+
+                signalsContainer.innerHTML = `
+
+                    <div class="loading-message">
+
+                        Unable to load AI insights.
+
+                        <br><br>
+
+                        Make sure the Lumiq backend
+                        is running.
+
+                    </div>
+
+                `;
+
+            }
+
+        }
+
+
+        /* START */
+
+        loadInsights();
+        function openInsightDetails(type) {
+    window.location.href = `insight_details.html?type=${type}`;
+}
+
+    </script>
+
+
+    <!-- Theme -->
+
+    <script src="js/theme.js"></script>
+
+</body>
+
+</html>

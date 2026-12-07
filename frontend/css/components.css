@@ -1,0 +1,328 @@
+/* =====================================================
+   LUMIQ NAVBAR
+===================================================== */
+
+.navbar {
+
+    width: 88%;
+
+    min-height: 72px;
+
+    margin: 25px auto;
+
+    padding: 0 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    background: var(--surface);
+
+    backdrop-filter: blur(18px);
+
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid var(--border);
+
+    border-radius: 20px;
+
+    box-shadow: var(--shadow);
+
+    transition:
+
+        background .45s ease,
+        border-color .45s ease,
+        box-shadow .45s ease;
+
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+.logo-icon {
+
+    font-size: 28px;
+
+    color: var(--accent);
+
+}
+
+
+.logo-text {
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    font-family: var(--heading-font);
+
+    color: var(--heading-color);
+
+}
+
+
+/* =====================================================
+   NAV LINKS
+===================================================== */
+
+.nav-links {
+
+    display: flex;
+
+    gap: 35px;
+
+    list-style: none;
+
+}
+
+
+.nav-links a {
+
+    color: var(--text-color);
+
+    font-weight: 500;
+
+    transition:
+
+        color .3s ease,
+        opacity .3s ease;
+
+}
+
+
+.nav-links a:hover {
+
+    color: var(--heading-color);
+
+}
+
+
+/* =====================================================
+   NAV BUTTONS
+===================================================== */
+
+.nav-buttons {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+/* =====================================================
+   LOGIN
+===================================================== */
+
+.login-btn {
+
+    padding: 12px 22px;
+
+    border: 1px solid transparent;
+
+    border-radius: 12px;
+
+    background: transparent;
+
+    color: var(--heading-color);
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: var(--transition);
+
+}
+
+
+.login-btn:hover {
+
+    background: var(--surface-hover);
+
+    border-color: var(--border);
+
+}
+
+
+/* =====================================================
+   REGISTER
+===================================================== */
+
+.register-btn {
+
+    padding: 12px 22px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            var(--primary),
+            var(--secondary)
+        );
+
+    color: #FFFFFF;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: var(--transition);
+
+}
+
+
+.register-btn:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+
+        0 15px 25px
+        rgba(37,99,235,.35);
+
+}
+
+
+/* =====================================================
+   THEME BUTTON
+===================================================== */
+
+.theme-toggle {
+
+    flex-shrink: 0;
+
+}
+
+
+/* =====================================================
+   MOBILE NAVIGATION
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+
+        width: 94%;
+
+        padding: 0 20px;
+
+    }
+
+
+    .nav-links {
+
+        display: none;
+
+    }
+
+
+    .logo-text {
+
+        font-size: 24px;
+
+    }
+
+
+    .nav-buttons {
+
+        gap: 7px;
+
+    }
+
+
+    .login-btn,
+    .register-btn {
+
+        padding: 10px 14px;
+
+    }
+
+
+    .theme-toggle {
+
+        min-width: 45px;
+
+        width: 45px;
+
+        padding: 0;
+
+    }
+
+
+    #themeText {
+
+        display: none;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+
+        min-height: 64px;
+
+        margin: 15px auto;
+
+        padding: 0 14px;
+
+        border-radius: 16px;
+
+    }
+
+
+    .logo-icon {
+
+        font-size: 23px;
+
+    }
+
+
+    .logo-text {
+
+        font-size: 22px;
+
+    }
+
+
+    .login-btn {
+
+        display: none;
+
+    }
+
+
+    .register-btn {
+
+        padding: 9px 13px;
+
+        font-size: 14px !important;
+
+    }
+
+}

@@ -1,0 +1,229 @@
+
+/* =====================================================
+   LUMIQ — INSIGHT DETAILS
+===================================================== */
+
+.insight-details-page {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px 0 50px;
+}
+
+/* BACK LINK */
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #aab5ff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.back-link:hover {
+    color: #ffffff;
+    transform: translateX(-4px);
+}
+
+/* HEADER */
+
+.insight-details-header {
+    position: relative;
+    overflow: hidden;
+    padding: 38px;
+    margin-bottom: 25px;
+    border: 1px solid rgba(170, 181, 255, 0.16);
+    border-radius: 20px;
+    background: linear-gradient(
+        135deg,
+        rgba(112, 126, 255, 0.13),
+        rgba(112, 126, 255, 0.025)
+    );
+}
+
+.insight-details-header::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    right: -100px;
+    top: -130px;
+    border-radius: 50%;
+    background: rgba(112, 126, 255, 0.10);
+    filter: blur(45px);
+    pointer-events: none;
+}
+
+.insight-details-header .panel-label {
+    color: #aab5ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.insight-details-header h1 {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 14px;
+    font-family: "Poppins", sans-serif;
+    font-size: 34px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.insight-details-header > p:not(.panel-label) {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    color: #cbd5e1;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.insight-details-header .insight-card-tag {
+    position: relative;
+    z-index: 1;
+}
+
+/* CONTENT PANEL */
+
+.insight-details-content {
+    padding: 35px;
+}
+
+.insight-details-content h2 {
+    margin: 0 0 13px;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.insight-details-content p {
+    margin: 0 0 30px;
+    color: #cbd5e1;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* ACTION LIST */
+
+.insight-action-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid rgba(170, 181, 255, 0.12);
+    border-radius: 12px;
+    background: rgba(170, 181, 255, 0.045);
+}
+
+.insight-action-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    background: rgba(170, 181, 255, 0.15);
+    color: #aab5ff;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.insight-action-item p {
+    margin: 2px 0 0;
+    color: #dbe3f0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* STRATEGIC TAKEAWAY */
+
+#insightTakeaway {
+    padding: 20px;
+    margin-bottom: 0;
+    border-left: 3px solid #aab5ff;
+    border-radius: 0 12px 12px 0;
+    background: rgba(170, 181, 255, 0.07);
+}
+
+/* LIGHT MODE */
+
+body.light-mode .insight-details-header {
+    background: linear-gradient(
+        135deg,
+        rgba(99, 102, 241, 0.09),
+        rgba(99, 102, 241, 0.025)
+    );
+    border-color: rgba(79, 70, 229, 0.15);
+}
+
+body.light-mode .insight-details-header h1,
+body.light-mode .insight-details-content h2 {
+    color: #172033;
+}
+
+body.light-mode .insight-details-header > p:not(.panel-label),
+body.light-mode .insight-details-content p {
+    color: #475569;
+}
+
+body.light-mode .insight-details-header .panel-label {
+    color: #4f46e5;
+}
+
+body.light-mode .back-link {
+    color: #4f46e5;
+}
+
+body.light-mode .back-link:hover {
+    color: #312e81;
+}
+
+body.light-mode .insight-action-item {
+    background: rgba(79, 70, 229, 0.035);
+    border-color: rgba(79, 70, 229, 0.12);
+}
+
+body.light-mode .insight-action-number {
+    background: rgba(79, 70, 229, 0.10);
+    color: #4f46e5;
+}
+
+body.light-mode #insightTakeaway {
+    background: rgba(79, 70, 229, 0.055);
+    border-left-color: #4f46e5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .insight-details-page {
+        padding: 5px 0 30px;
+    }
+
+    .insight-details-header {
+        padding: 25px;
+    }
+
+    .insight-details-header h1 {
+        font-size: 26px;
+    }
+
+    .insight-details-content {
+        padding: 24px;
+    }
+
+    .insight-details-content h2 {
+        font-size: 18px;
+    }
+
+}

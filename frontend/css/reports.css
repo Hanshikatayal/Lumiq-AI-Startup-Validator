@@ -1,0 +1,381 @@
+/* =====================================================
+   LUMIQ — STRATEGIC REPORTS
+===================================================== */
+
+
+/* =====================================================
+   REPORT PAGE
+===================================================== */
+
+.reports-page {
+    min-height: 100vh;
+    background: var(--dark);
+    color: var(--white);
+}
+
+
+/* =====================================================
+   REPORT INTRO
+===================================================== */
+
+.reports-intro {
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* subtle blue/purple glow */
+
+.reports-intro::after {
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    right: -100px;
+    top: -140px;
+
+    background: rgba(37, 99, 235, 0.10);
+
+    filter: blur(80px);
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+
+/* =====================================================
+   REPORT STATISTICS
+===================================================== */
+
+.reports-stats {
+    margin-bottom: 24px;
+}
+
+
+/* =====================================================
+   REPORT STAT CARDS
+===================================================== */
+
+.report-stat-card {
+    position: relative;
+
+    overflow: hidden;
+
+    transition: 0.3s ease;
+}
+
+.report-stat-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 120px;
+    height: 120px;
+
+    right: -50px;
+    bottom: -60px;
+
+    border-radius: 50%;
+
+    background: rgba(124, 58, 237, 0.08);
+
+    filter: blur(20px);
+
+    pointer-events: none;
+}
+
+.report-stat-card:hover {
+    transform: translateY(-4px);
+
+    border-color: rgba(170, 181, 255, 0.25);
+}
+
+
+/* =====================================================
+   REPORT SCORE
+===================================================== */
+
+.report-score {
+    font-family: "Poppins", sans-serif;
+
+    font-size: 38px;
+
+    font-weight: 600;
+
+    line-height: 1.2;
+
+    margin-bottom: 5px;
+}
+
+
+/* =====================================================
+   STRONGEST VENTURE
+===================================================== */
+
+#strongestName {
+    max-width: 220px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+
+/* =====================================================
+   REPORT LIBRARY
+===================================================== */
+
+.reports-library {
+    margin-bottom: 30px;
+}
+
+
+/* =====================================================
+   REPORT ROW
+===================================================== */
+
+#reportsContainer {
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+#reportsContainer .venture-row {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        140px
+        100px;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 20px 5px;
+
+    border-bottom:
+        1px solid
+        rgba(203, 213, 225, 0.08);
+
+    transition: 0.25s ease;
+}
+
+
+#reportsContainer .venture-row:hover {
+    background: rgba(255,255,255,0.025);
+
+    transform: translateX(3px);
+}
+
+
+/* =====================================================
+   REPORT ICON
+===================================================== */
+
+#reportsContainer .venture-icon {
+    width: 46px;
+    height: 46px;
+
+    min-width: 46px;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(37, 99, 235, 0.18),
+            rgba(124, 58, 237, 0.18)
+        );
+
+    border:
+        1px solid
+        rgba(170,181,255,0.12);
+
+    color: #aab5ff;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   REPORT NAME
+===================================================== */
+
+#reportsContainer .venture-info strong {
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: var(--white);
+}
+
+
+/* =====================================================
+   REPORT DESCRIPTION
+===================================================== */
+
+#reportsContainer .venture-info span {
+    margin-top: 4px;
+
+    font-size: 12px;
+
+    color: var(--text);
+
+    opacity: 0.75;
+}
+
+
+/* =====================================================
+   GENERATED BADGE
+===================================================== */
+
+#reportsContainer .venture-stage span {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    background:
+        rgba(34,197,94,0.10);
+
+    border:
+        1px solid
+        rgba(34,197,94,0.15);
+
+    color: #86efac;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   SCORE
+===================================================== */
+
+#reportsContainer .venture-score {
+    text-align: right;
+}
+
+
+#reportsContainer .venture-score strong {
+    font-family: "Poppins", sans-serif;
+
+    font-size: 22px;
+
+    font-weight: 600;
+
+    color: var(--white);
+}
+
+
+#reportsContainer .venture-score span {
+    font-size: 11px;
+
+    color: var(--text);
+
+    opacity: 0.65;
+}
+
+
+/* =====================================================
+   EMPTY / LOADING
+===================================================== */
+
+#reportsContainer .loading-message,
+#reportsContainer .empty-state {
+    padding: 60px 25px;
+
+    text-align: center;
+
+    color: var(--text);
+}
+
+
+#reportsContainer .empty-state h3 {
+    margin-bottom: 10px;
+
+    color: var(--white);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 22px;
+}
+
+
+#reportsContainer .empty-state p {
+    max-width: 500px;
+
+    margin: 0 auto 25px;
+
+    color: var(--text);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 800px) {
+
+    #reportsContainer .venture-row {
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+    }
+
+    #reportsContainer .venture-score {
+        text-align: left;
+    }
+
+    #reportsContainer .venture-stage {
+        text-align: left;
+    }
+
+}
+
+/* Clickable report rows */
+
+.reports-library .venture-row {
+    cursor: pointer;
+    transition: background 0.25s ease,
+                transform 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.reports-library .venture-row:hover {
+    background: rgba(170, 181, 255, 0.07);
+    transform: translateX(4px);
+}
+
+.reports-library .venture-row:focus-visible {
+    outline: 2px solid #aab5ff;
+    outline-offset: 3px;
+}

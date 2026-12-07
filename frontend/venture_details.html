@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lumiq | Venture Details</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/venture_details.css">
+
+    <script src="js/theme.js"></script>
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        
+<aside class="sidebar">
+
+    <!-- BRAND -->
+    <div class="dashboard-brand">
+        <div class="dashboard-logo">◉</div>
+        <span>Lumiq</span>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="sidebar-nav">
+
+        <p class="nav-section-title">WORKSPACE</p>
+
+        <a href="dashboard.html" class="sidebar-link ">
+            <span class="sidebar-icon">⌂</span>
+            <span>Overview</span>
+        </a>
+
+        <a href="ventures.html" class="sidebar-link active">
+            <span class="sidebar-icon">◈</span>
+            <span>My Ventures</span>
+        </a>
+
+        <a href="venture.html" class="sidebar-link">
+            <span class="sidebar-icon">＋</span>
+            <span>New Venture</span>
+        </a>
+
+        <p class="nav-section-title second">INTELLIGENCE</p>
+
+        <a href="reports.html" class="sidebar-link">
+            <span class="sidebar-icon">◇</span>
+            <span>Reports</span>
+        </a>
+
+        <a href="insights.html" class="sidebar-link">
+            <span class="sidebar-icon">✦</span>
+            <span>Insights</span>
+        </a>
+
+    </nav>
+
+    <!-- SIDEBAR BOTTOM -->
+    <div class="sidebar-bottom">
+
+        <button id="themeToggle" class="theme-toggle" type="button">
+            ☀️
+            <span>Light Mode</span>
+        </button>
+
+        <a href="settings.html" class="sidebar-link">
+            <span class="sidebar-icon">⚙</span>
+            <span>Settings</span>
+        </a>
+
+        <div class="user-mini">
+            <div class="user-avatar">A</div>
+
+            <div class="user-info">
+                <strong>Founder</strong>
+                <span>Demo Account</span>
+            </div>
+        </div>
+
+    </div>
+
+</aside>
+
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <a href="dashboard.html">← Back to Dashboard</a>
+            </header>
+
+            <section class="venture-details-content">
+
+                <div class="section-label">VENTURE OVERVIEW</div>
+
+                <h1 id="ventureName">Loading venture...</h1>
+
+                <p id="ventureIdea"></p>
+
+                <div class="venture-details-stats">
+
+                    <div class="stat-card">
+                        <span>Latest Validation Score</span>
+                        <h2 id="validationScore">--</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Total Analysis Versions</span>
+                        <h2 id="totalVersions">--</h2>
+                    </div>
+
+                </div>
+
+                <section class="analysis-history-section">
+
+                    <h2>Analysis History</h2>
+
+                    <p>Explore all saved research versions of this venture.</p>
+
+                    <div id="analysisHistory">
+                        Loading analysis history...
+                    </div>
+
+                </section>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+<script src="js/venture_details.js"></script>
+</html>

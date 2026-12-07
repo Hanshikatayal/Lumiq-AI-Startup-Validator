@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Lumiq | Venture Workspace</title>
+
+    <!-- Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/variables.css">
+
+    <link rel="stylesheet"
+          href="css/venture.css">
+
+</head>
+
+
+<body class="venture-page">
+
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+
+    <header class="venture-header">
+
+
+        <!-- Brand -->
+
+        <div class="venture-brand">
+
+            <div class="venture-logo">
+                ◉
+            </div>
+
+            <span>
+                Lumiq
+            </span>
+
+        </div>
+
+
+        <!-- Breadcrumb -->
+
+        <div class="venture-breadcrumb">
+
+            Workspace
+
+            <span>/</span>
+
+            New Venture
+
+        </div>
+
+
+        <!-- Actions -->
+
+        <div class="venture-actions">
+
+
+            <button
+                id="themeToggle"
+                class="theme-toggle"
+                type="button"
+            >
+
+                🌙
+
+                <span>
+                    Light Mode
+                </span>
+
+            </button>
+
+
+            <a
+                href="dashboard.html"
+                class="back-dashboard"
+            >
+
+                ← Dashboard
+
+            </a>
+
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================================
+         MAIN WORKSPACE
+    ========================================== -->
+
+    <main class="venture-main">
+
+
+        <!-- =====================================
+             INTRO
+        ====================================== -->
+
+        <section class="venture-intro">
+
+            <p class="venture-label">
+                LUMIQ VENTURE ENGINE
+            </p>
+
+
+            <h1>
+
+                Bring your idea
+
+                <span>
+                    into the light.
+                </span>
+
+            </h1>
+
+
+            <p class="venture-description">
+
+                Start with a raw idea. Lumiq will help you
+                understand its potential, risks, market,
+                competition and strategic direction.
+
+            </p>
+
+        </section>
+
+
+
+        <!-- =====================================
+             IDEA WORKSPACE
+        ====================================== -->
+
+        <section class="idea-workspace">
+
+
+            <div class="idea-header">
+
+                <div>
+
+                    <p class="section-label">
+                        STEP 01
+                    </p>
+
+                    <h2>
+                        Tell us about your idea
+                    </h2>
+
+                </div>
+
+
+                <span class="step-status">
+                    1 / 4
+                </span>
+
+            </div>
+
+
+
+            <div class="idea-card">
+
+
+                <label for="ventureName">
+                    Venture Name
+                </label>
+
+
+                <input
+                    type="text"
+                    id="ventureName"
+                    placeholder="Give your idea a working name..."
+                >
+
+
+
+                <label for="ventureIdea">
+                    Describe your idea
+                </label>
+
+
+                <textarea
+                    id="ventureIdea"
+                    rows="7"
+                    placeholder="Explain your idea in your own words. Don't worry about making it perfect..."
+                ></textarea>
+                <!-- ANALYSIS MODE -->
+
+                 
+<!-- ANALYSIS MODE -->
+
+<div class="analysis-mode">
+
+    <p class="analysis-mode-heading">
+        Choose How Lumiq Should Analyze Your Idea
+    </p>
+
+    <!-- STANDARD ANALYSIS -->
+
+    <label class="analysis-option">
+
+        <input
+            type="radio"
+            name="analysisMode"
+            value="standard"
+            class="analysis-radio"
+            checked
+        >
+
+        <div class="analysis-option-content">
+
+            <strong>Standard Analysis</strong>
+
+            <p>
+                Use previously saved research whenever available.
+                Keeps your analysis consistent and avoids
+                unnecessary repeated AI requests.
+            </p>
+
+            <span class="analysis-option-note">
+                Best for reviewing your existing analysis
+            </span>
+
+        </div>
+
+    </label>
+
+
+    <!-- REFRESH MARKET RESEARCH -->
+
+    <label class="analysis-option">
+
+        <input
+            type="radio"
+            name="analysisMode"
+            value="refresh"
+            class="analysis-radio"
+        >
+
+        <div class="analysis-option-content">
+
+            <strong>Refresh Market Research</strong>
+
+            <p>
+                Generate a fresh research version with updated
+                market insights while preserving previous
+                analysis versions.
+            </p>
+
+            <span class="analysis-option-note">
+                Best for exploring new market insights
+            </span>
+
+        </div>
+
+    </label>
+
+</div>
+
+
+
+                <!-- VALIDATION MESSAGE -->
+
+                <div
+                    id="validationMessage"
+                    class="validation-message"
+                    style="display: none;"
+                ></div>
+
+
+
+                <div class="idea-footer">
+
+
+                    <div class="idea-hint">
+
+                        <span>
+                            ✦
+                        </span>
+
+                        You can start with a simple thought.
+
+                    </div>
+
+
+
+                    <button
+                        class="analyze-btn"
+                        id="analyzeIdea"
+                        type="button"
+                    >
+
+                        <span class="btn-text">
+                            Illuminate Idea
+                        </span>
+
+                        <span class="btn-arrow">
+                            →
+                        </span>
+
+                    </button>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             ANALYSIS PREVIEW
+        ====================================== -->
+
+        <section class="analysis-preview">
+
+
+            <div class="preview-header">
+
+                <div>
+
+                    <p class="section-label">
+                        WHAT HAPPENS NEXT
+                    </p>
+
+                    <h2>
+                        Lumiq will investigate
+                    </h2>
+
+                </div>
+
+
+                <span class="ai-badge">
+                    AI POWERED
+                </span>
+
+            </div>
+
+
+
+            <div class="analysis-grid">
+
+
+                <div class="analysis-item">
+
+                    <div class="analysis-icon">
+                        ◇
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Market Intelligence
+                        </strong>
+
+                        <p>
+                            Understand the market,
+                            demand and opportunity.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="analysis-item">
+
+                    <div class="analysis-icon">
+                        ◎
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Competitor Landscape
+                        </strong>
+
+                        <p>
+                            Discover existing players
+                            and potential gaps.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="analysis-item">
+
+                    <div class="analysis-icon">
+                        ◈
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Business Viability
+                        </strong>
+
+                        <p>
+                            Explore revenue models,
+                            users and scalability.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="analysis-item">
+
+                    <div class="analysis-icon">
+                        ⚠
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Risk Detection
+                        </strong>
+
+                        <p>
+                            Identify weaknesses,
+                            risks and assumptions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="analysis-item">
+
+                    <div class="analysis-icon">
+                        ✦
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Strategic Opportunities
+                        </strong>
+
+                        <p>
+                            Find differentiators and
+                            opportunities worth exploring.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="analysis-item">
+
+                    <div class="analysis-icon">
+                        ◎
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Validation Score
+                        </strong>
+
+                        <p>
+                            Receive an overall strategic
+                            assessment of your idea.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             PRODUCT NOTE
+        ====================================== -->
+
+        <section class="product-note">
+
+            <span>
+                ✦
+            </span>
+
+            <div>
+
+                <strong>
+                    Lumiq doesn't build the startup for you.
+                </strong>
+
+                <p>
+                    It gives you the intelligence to decide
+                    whether the startup is worth building.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             AI ANALYSIS OVERLAY
+        ========================================== -->
+
+        <div
+            class="analysis-overlay"
+            id="analysisOverlay"
+        >
+
+            <div class="analysis-screen">
+
+
+                <div class="analysis-symbol">
+                    ✦
+                </div>
+
+
+                <p class="analysis-label">
+                    LUMIQ INTELLIGENCE ENGINE
+                </p>
+
+
+                <h2>
+
+                    Illuminating
+
+                    <span id="analysisVentureName">
+                        your idea
+                    </span>
+
+                    <span>
+                        ...
+                    </span>
+
+                </h2>
+
+
+                <p class="analysis-description">
+
+                    Lumiq is examining your venture from
+                    multiple strategic perspectives.
+
+                </p>
+
+
+
+                <div class="analysis-progress">
+
+                    <div
+                        class="analysis-progress-bar"
+                        id="analysisProgressBar"
+                    ></div>
+
+                </div>
+
+
+
+                <div class="analysis-percentage">
+
+                    <span id="analysisPercentage">
+                        0%
+                    </span>
+
+                </div>
+
+
+
+                <div class="analysis-steps">
+
+
+                    <div
+                        class="analysis-step active"
+                        id="step1"
+                    >
+
+                        <span>
+                            01
+                        </span>
+
+                        Understanding the problem
+
+                    </div>
+
+
+
+                    <div
+                        class="analysis-step"
+                        id="step2"
+                    >
+
+                        <span>
+                            02
+                        </span>
+
+                        Analyzing the market
+
+                    </div>
+
+
+
+                    <div
+                        class="analysis-step"
+                        id="step3"
+                    >
+
+                        <span>
+                            03
+                        </span>
+
+                        Mapping competitors
+
+                    </div>
+
+
+
+                    <div
+                        class="analysis-step"
+                        id="step4"
+                    >
+
+                        <span>
+                            04
+                        </span>
+
+                        Detecting opportunities
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- =========================================
+         VENTURE JAVASCRIPT
+    ========================================== -->
+
+    <script>
+
+
+        const analyzeButton =
+            document.getElementById(
+                "analyzeIdea"
+            );
+
+
+        const analysisOverlay =
+            document.getElementById(
+                "analysisOverlay"
+            );
+
+
+        const progressBar =
+            document.getElementById(
+                "analysisProgressBar"
+            );
+
+
+        const percentage =
+            document.getElementById(
+                "analysisPercentage"
+            );
+
+
+        const analysisVentureName =
+            document.getElementById(
+                "analysisVentureName"
+            );
+
+
+        const validationMessage =
+            document.getElementById(
+                "validationMessage"
+            );
+
+
+        const ventureNameInput =
+            document.getElementById(
+                "ventureName"
+            );
+
+
+        const ventureIdeaInput =
+            document.getElementById(
+                "ventureIdea"
+            );
+
+
+
+        // =================================================
+        // VALIDATION HELPERS
+        // =================================================
+
+        function getLetters(text) {
+
+            return (
+                text.match(/[A-Za-z]/g) || []
+            ).length;
+
+        }
+
+
+        function getWords(text) {
+
+            return (
+                text.match(/\b[A-Za-z]+\b/g) || []
+            );
+
+        }
+
+
+        function showValidationMessage(message) {
+
+            validationMessage.textContent =
+                message;
+
+            validationMessage.style.display =
+                "block";
+
+        }
+
+
+        function hideValidationMessage() {
+
+            validationMessage.textContent =
+                "";
+
+            validationMessage.style.display =
+                "none";
+
+        }
+
+
+        function validateVentureInput(
+            name,
+            idea
+        ) {
+
+
+            // -------------------------------------------------
+            // NAME
+            // -------------------------------------------------
+
+            if (!name) {
+
+                return {
+                    valid: false,
+                    message:
+                        "Please enter a venture name."
+                };
+
+            }
+
+
+            const nameLetters =
+                getLetters(name);
+
+
+            if (nameLetters < 2) {
+
+                return {
+                    valid: false,
+                    message:
+                        "Please enter a meaningful venture name."
+                };
+
+            }
+
+
+            if (!/[A-Za-z]{2,}/.test(name)) {
+
+                return {
+                    valid: false,
+                    message:
+                        "Please enter a meaningful venture name."
+                };
+
+            }
+
+
+
+            // -------------------------------------------------
+            // IDEA
+            // -------------------------------------------------
+
+            if (!idea) {
+
+                return {
+                    valid: false,
+                    message:
+                        "Please describe your startup idea."
+                };
+
+            }
+
+
+            const ideaLetters =
+                getLetters(idea);
+
+
+            if (ideaLetters < 15) {
+
+                return {
+                    valid: false,
+                    message:
+                        "Your idea needs a little more detail. Tell us what your product does, who it helps, or what problem it solves."
+                };
+
+            }
+
+
+            const words =
+                getWords(idea);
+
+
+            if (words.length < 4) {
+
+                return {
+                    valid: false,
+                    message:
+                        "Please describe your startup idea in a little more detail."
+                };
+
+            }
+
+
+            if (!/[A-Za-z]/.test(idea)) {
+
+                return {
+                    valid: false,
+                    message:
+                        "Please enter a meaningful startup idea."
+                };
+
+            }
+
+
+            // Reject repeated garbage
+            if (/(.)\1{7,}/.test(idea)) {
+
+                return {
+                    valid: false,
+                    message:
+                        "Please enter a meaningful description of your startup idea."
+                };
+
+            }
+
+
+            return {
+                valid: true,
+                message: ""
+            };
+
+        }
+
+
+
+        // =================================================
+        // ILLUMINATE IDEA
+        // =================================================
+
+        analyzeButton.addEventListener(
+            "click",
+            async function () {
+
+
+                const name =
+                    ventureNameInput.value.trim();
+
+
+                const idea =
+                    ventureIdeaInput.value.trim();
+
+
+
+                // -------------------------------------------------
+                // VALIDATE BEFORE DOING ANYTHING
+                // -------------------------------------------------
+
+                const validation =
+                    validateVentureInput(
+                        name,
+                        idea
+                    );
+
+
+                if (!validation.valid) {
+
+                    showValidationMessage(
+                        validation.message
+                    );
+
+                    return;
+
+                }
+
+
+                hideValidationMessage();
+
+
+
+                // -------------------------------------------------
+                // SHOW NAME
+                // -------------------------------------------------
+
+                if (analysisVentureName) {
+
+                    analysisVentureName.textContent =
+                        name;
+
+                }
+
+
+
+                // -------------------------------------------------
+                // SAVE BASIC DATA
+                // -------------------------------------------------
+
+                localStorage.setItem(
+                    "lumiqVentureName",
+                    name
+                );
+
+
+                localStorage.setItem(
+                    "lumiqVentureIdea",
+                    idea
+                );
+
+
+
+                // -------------------------------------------------
+                // PREPARE BUTTON
+                // -------------------------------------------------
+
+                const btnText =
+                    analyzeButton.querySelector(
+                        ".btn-text"
+                    );
+
+
+                if (btnText) {
+
+                    btnText.textContent =
+                        "Preparing...";
+
+                }
+
+
+                analyzeButton.disabled =
+                    true;
+
+
+
+                try {
+
+
+                    // =============================================
+                    // SEND DATA TO FASTAPI
+                    // =============================================
+
+                    const response =
+                        await fetch(
+                            "http://127.0.0.1:8000/api/venture/analyze",
+                            {
+                                method: "POST",
+
+                                headers: {
+                                    "Content-Type":
+                                        "application/json"
+                                },
+                                body: JSON.stringify({
+                                    name: name,
+                                    idea: idea,
+                                    analysis_mode: document.querySelector('input[name="analysisMode"]:checked').value
+                                })
+                            }
+                        );
+
+
+
+                    // =============================================
+                    // HANDLE BACKEND VALIDATION
+                    // =============================================
+
+                    if (!response.ok) {
+
+
+                        let errorMessage =
+                            "Unable to analyze this venture.";
+
+
+                        try {
+
+                            const errorData =
+                                await response.json();
+
+
+                            if (
+                                errorData.detail
+                            ) {
+
+                                errorMessage =
+                                    errorData.detail;
+
+                            }
+
+                        }
+                        catch (
+                            backendError
+                        ) {
+
+                            console.error(
+                                backendError
+                            );
+
+                        }
+
+
+                        throw new Error(
+                            errorMessage
+                        );
+
+                    }
+
+
+
+                    // =============================================
+                    // GET RESPONSE
+                    // =============================================
+
+                    const data =
+                        await response.json();
+
+
+
+                    // =============================================
+                    // SAVE ANALYSIS
+                    // =============================================
+
+                    localStorage.setItem(
+                        "lumiqAnalysis",
+                        JSON.stringify(
+                            data.analysis
+                        )
+                    );
+                    localStorage.setItem(
+    "lumiqVentureId",
+    data.venture_id
+);
+
+
+
+                    console.log(
+                        "Lumiq Backend Response:",
+                        data
+                    );
+
+
+
+                    // =============================================
+                    // SHOW ANALYSIS SCREEN
+                    // =============================================
+
+                    analysisOverlay.classList.add(
+                        "show"
+                    );
+
+
+
+                    // =============================================
+                    // PROGRESS ANIMATION
+                    // =============================================
+
+                    let progress = 0;
+
+
+                    const progressInterval =
+                        setInterval(
+                            function () {
+
+
+                                progress +=
+                                    Math.floor(
+                                        Math.random() * 8
+                                    ) + 4;
+
+
+                                if (
+                                    progress >= 100
+                                ) {
+
+                                    progress =
+                                        100;
+
+
+                                    clearInterval(
+                                        progressInterval
+                                    );
+
+
+                                    progressBar.style.width =
+                                        "100%";
+
+
+                                    percentage.textContent =
+                                        "100%";
+
+
+
+                                    setTimeout(
+                                        function () {
+
+                                            window.location.assign(
+                                                "./report.html"
+                                            );
+
+                                        },
+                                        1000
+                                    );
+
+                                }
+
+
+                                progressBar.style.width =
+                                    progress + "%";
+
+
+                                percentage.textContent =
+                                    progress + "%";
+
+
+                                updateAnalysisSteps(
+                                    progress
+                                );
+
+
+                            },
+                            500
+                        );
+
+                }
+
+
+
+                catch (error) {
+
+
+                    console.error(
+                        "Lumiq Backend Error:",
+                        error
+                    );
+
+
+                    showValidationMessage(
+                        error.message
+                    );
+
+
+                    analyzeButton.disabled =
+                        false;
+
+
+                    if (btnText) {
+
+                        btnText.textContent =
+                            "Illuminate Idea";
+
+                    }
+
+                }
+
+            }
+        );
+
+
+
+        // =================================================
+        // UPDATE ANALYSIS STEPS
+        // =================================================
+
+        function updateAnalysisSteps(
+            progress
+        ) {
+
+
+            const steps = [
+
+                document.getElementById(
+                    "step1"
+                ),
+
+                document.getElementById(
+                    "step2"
+                ),
+
+                document.getElementById(
+                    "step3"
+                ),
+
+                document.getElementById(
+                    "step4"
+                )
+
+            ];
+
+
+
+            steps.forEach(
+                function (step) {
+
+                    step.classList.remove(
+                        "active"
+                    );
+
+                }
+            );
+
+
+
+            if (progress < 25) {
+
+
+                steps[0].classList.add(
+                    "active"
+                );
+
+            }
+
+
+            else if (progress < 50) {
+
+
+                steps[0].classList.add(
+                    "completed"
+                );
+
+
+                steps[1].classList.add(
+                    "active"
+                );
+
+            }
+
+
+            else if (progress < 75) {
+
+
+                steps[0].classList.add(
+                    "completed"
+                );
+
+
+                steps[1].classList.add(
+                    "completed"
+                );
+
+
+                steps[2].classList.add(
+                    "active"
+                );
+
+            }
+
+
+            else {
+
+
+                steps[0].classList.add(
+                    "completed"
+                );
+
+
+                steps[1].classList.add(
+                    "completed"
+                );
+
+
+                steps[2].classList.add(
+                    "completed"
+                );
+
+
+                steps[3].classList.add(
+                    "active"
+                );
+
+            }
+
+        }
+
+
+    </script>
+
+
+
+    <!-- GLOBAL THEME SCRIPT -->
+
+    <script src="js/theme.js"></script>
+
+
+</body>
+
+</html>
+

@@ -1,0 +1,445 @@
+/* =========================================
+   LUMIQ LOGIN PAGE
+========================================= */
+
+.login-page {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+
+    background: #08090d;
+    color: white;
+}
+
+
+
+/* =========================================
+   LOGIN CONTAINER
+========================================= */
+
+.login-container {
+    width: min(440px, 90%);
+    position: relative;
+    z-index: 10;
+
+    padding: 40px 0;
+}
+
+
+/* =========================================
+   BRAND
+========================================= */
+
+.login-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+
+    margin-bottom: 40px;
+}
+
+.login-logo {
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 10px;
+
+    background: rgba(255,255,255,0.04);
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.login-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.login-label {
+    margin: 0 0 12px;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+    opacity: 0.45;
+}
+
+.login-heading h1 {
+    margin: 0 0 12px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+
+    line-height: 1.2;
+}
+
+.login-heading h1 span {
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #9baeff
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.login-heading > p:last-child {
+    margin: 0;
+
+    font-size: 14px;
+    opacity: 0.5;
+}
+
+
+/* =========================================
+   LOGIN CARD
+========================================= */
+
+.login-card {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 32px;
+
+    border-radius: 24px;
+
+    border: 1px solid rgba(255,255,255,0.09);
+
+    background: rgba(255,255,255,0.035);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 25px 80px rgba(0,0,0,0.35);
+}
+
+
+/* =========================================
+   INPUT GROUP
+========================================= */
+
+.input-group {
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    display: block;
+
+    margin-bottom: 9px;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    opacity: 0.7;
+}
+
+
+/* =========================================
+   INPUT
+========================================= */
+
+.input-group input {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 14px 15px;
+
+    border-radius: 12px;
+
+    border: 1px solid rgba(255,255,255,0.09);
+
+    outline: none;
+
+    background: rgba(0,0,0,0.18);
+
+    color: white;
+
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+
+    transition: 0.3s ease;
+}
+
+.input-group input::placeholder {
+    color: rgba(255,255,255,0.25);
+}
+
+.input-group input:focus {
+    border-color: rgba(150,165,255,0.5);
+
+    background: rgba(0,0,0,0.25);
+
+    box-shadow:
+        0 0 0 3px rgba(150,165,255,0.06);
+}
+
+
+/* =========================================
+   PASSWORD LABEL
+========================================= */
+
+.password-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.password-label a {
+    font-size: 11px;
+
+    color: rgba(170,180,255,0.8);
+
+    text-decoration: none;
+}
+
+
+/* =========================================
+   CONTINUE BUTTON
+========================================= */
+
+.login-submit {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: white;
+    color: #08090d;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    transition: 0.3s ease;
+}
+
+.login-submit:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 30px rgba(255,255,255,0.12);
+}
+
+.login-submit span {
+    font-size: 17px;
+}
+
+
+/* =========================================
+   DIVIDER
+========================================= */
+
+.login-divider {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 25px 0;
+}
+
+.login-divider span {
+    height: 1px;
+    flex: 1;
+
+    background: rgba(255,255,255,0.08);
+}
+
+.login-divider p {
+    margin: 0;
+
+    font-size: 11px;
+
+    opacity: 0.35;
+}
+
+
+/* =========================================
+   DEMO BUTTON
+========================================= */
+
+.demo-login {
+    width: 100%;
+
+    padding: 13px;
+
+    border-radius: 12px;
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    background: rgba(255,255,255,0.025);
+
+    color: white;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.demo-login:hover {
+    background: rgba(255,255,255,0.06);
+
+    border-color: rgba(255,255,255,0.18);
+}
+
+.demo-login span {
+    margin-left: 8px;
+}
+
+
+/* =========================================
+   REGISTER TEXT
+========================================= */
+
+.register-text {
+    text-align: center;
+
+    font-size: 12px;
+
+    opacity: 0.45;
+
+    margin: 25px 0 0;
+}
+
+.register-text a {
+    color: white;
+
+    opacity: 0.9;
+
+    text-decoration: none;
+
+    margin-left: 4px;
+}
+
+.register-text a:hover {
+    opacity: 1;
+}
+
+
+/* =========================================
+   BACK TO HOME
+========================================= */
+
+.back-home {
+    display: block;
+
+    text-align: center;
+
+    margin-top: 25px;
+
+    font-size: 12px;
+
+    color: rgba(255,255,255,0.4);
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.back-home:hover {
+    color: white;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+    .login-container {
+        width: 92%;
+        padding: 25px 0;
+    }
+
+    .login-card {
+        padding: 24px;
+    }
+
+    .login-heading h1 {
+        font-size: 27px;
+    }
+
+}
+/* =========================================
+   LOGIN PAGE SCROLL FIX
+========================================= */
+
+html,
+body {
+    min-height: 100%;
+    height: auto !important;
+    overflow-y: auto !important;
+    overflow-x: hidden;
+}
+
+body {
+    min-height: 100vh;
+}
+
+/* Allow the login content to extend beyond the screen */
+.login-page,
+.login-container,
+.login-wrapper,
+.auth-container,
+.auth-wrapper {
+    min-height: 100vh;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+/* Make sure the guest button can always be reached */
+.continue-demo,
+.guest-btn,
+.demo-btn {
+    position: relative;
+    z-index: 10;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    body {
+        overflow-y: auto !important;
+    }
+
+}

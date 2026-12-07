@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Lumiq — Settings</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <!-- Settings CSS -->
+    <link rel="stylesheet" href="css/settings.css">
+
+</head>
+
+
+<body class="dashboard-page settings-page">
+
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- BRAND -->
+
+        <div class="dashboard-brand">
+
+            <div class="dashboard-logo">
+                ◉
+            </div>
+
+            <span>
+                Lumiq
+            </span>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-section-title">
+                WORKSPACE
+            </p>
+
+
+            <a href="dashboard.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    ⌂
+                </span>
+
+                <span>
+                    Overview
+                </span>
+
+            </a>
+
+
+            <a href="ventures.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    ◈
+                </span>
+
+                <span>
+                    My Ventures
+                </span>
+
+            </a>
+
+
+            <a href="venture.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    ＋
+                </span>
+
+                <span>
+                    New Venture
+                </span>
+
+            </a>
+
+
+            <p class="nav-section-title second">
+                INTELLIGENCE
+            </p>
+
+
+            <a href="reports.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    ◇
+                </span>
+
+                <span>
+                    Reports
+                </span>
+
+            </a>
+
+
+            <a href="insights.html"
+               class="sidebar-link">
+
+                <span class="sidebar-icon">
+                    ✦
+                </span>
+
+                <span>
+                    Insights
+                </span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- =================================================
+             SIDEBAR BOTTOM
+        ================================================== -->
+
+        <div class="sidebar-bottom">
+
+
+            <!-- THEME BUTTON -->
+            <!-- IMPORTANT:
+                 Theme is ABOVE Settings
+            -->
+
+            <button
+                type="button"
+                class="theme-toggle"
+                id="themeToggle">
+
+                <span class="theme-icon">
+                    ☾
+                </span>
+
+                <span>
+                    Dark Mode
+                </span>
+
+            </button>
+
+
+            <!-- SETTINGS -->
+
+            <a href="settings.html"
+               class="sidebar-link active">
+
+                <span class="sidebar-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+
+            <!-- USER -->
+
+            <div class="user-mini">
+
+                <div class="user-avatar">
+                    A
+                </div>
+
+                <div class="user-info">
+
+                    <strong>
+                        Founder
+                    </strong>
+
+                    <span>
+                        Demo Account
+                    </span>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- =================================================
+             TOPBAR
+        ================================================== -->
+
+        <header class="dashboard-topbar">
+
+            <div>
+
+                <p class="breadcrumb">
+                    WORKSPACE / SETTINGS
+                </p>
+
+                <h1>
+                    Settings
+                </h1>
+
+            </div>
+
+
+            <a href="venture.html"
+               class="topbar-new">
+
+                + New Venture
+
+            </a>
+
+        </header>
+
+
+
+        <!-- =================================================
+             INTRO
+        ================================================== -->
+
+        <section class="welcome-section settings-intro">
+
+            <div>
+
+                <p class="welcome-label">
+                    LUMIQ WORKSPACE
+                </p>
+
+                <h2>
+                    Configure your workspace.
+                </h2>
+
+                <p>
+                    Manage your founder profile, intelligence
+                    preferences, and Lumiq workspace settings.
+                </p>
+
+            </div>
+
+
+            <div class="workspace-status">
+
+                <span class="status-dot"></span>
+
+                Workspace Active
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             SETTINGS GRID
+        ================================================== -->
+
+        <section class="settings-grid">
+
+
+            <!-- =================================================
+                 PROFILE
+            ================================================== -->
+
+            <div class="panel settings-card">
+
+
+                <div class="settings-card-header">
+
+                    <div>
+
+                        <p class="panel-label">
+                            PROFILE
+                        </p>
+
+                        <h3>
+                            Founder Profile
+                        </h3>
+
+                    </div>
+
+
+                    <span class="settings-icon">
+                        ◉
+                    </span>
+
+                </div>
+
+
+                <div class="settings-form">
+
+
+                    <div class="form-group">
+
+                        <label for="founderName">
+                            Founder Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="founderName"
+                            value="Founder"
+                            placeholder="Enter your name">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="accountType">
+                            Account Type
+                        </label>
+
+                        <input
+                            type="text"
+                            id="accountType"
+                            value="Demo Account"
+                            disabled>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="settings-button"
+                        id="saveProfileBtn">
+
+                        Save Changes
+
+                    </button>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 AI PREFERENCES
+            ================================================== -->
+
+            <div class="panel settings-card">
+
+
+                <div class="settings-card-header">
+
+                    <div>
+
+                        <p class="panel-label">
+                            INTELLIGENCE
+                        </p>
+
+                        <h3>
+                            AI Preferences
+                        </h3>
+
+                    </div>
+
+
+                    <span class="settings-icon">
+                        ✦
+                    </span>
+
+                </div>
+
+
+                <div class="preference-list">
+
+
+                    <!-- STRATEGIC INSIGHTS -->
+
+                    <div class="preference-item">
+
+                        <div>
+
+                            <strong>
+                                Strategic Insights
+                            </strong>
+
+                            <span>
+                                Show AI-generated opportunities
+                                and recommendations.
+                            </span>
+
+                        </div>
+
+
+                        <label class="toggle">
+
+                            <input
+                                type="checkbox"
+                                id="insightToggle"
+                                checked>
+
+                            <span class="toggle-slider"></span>
+
+                        </label>
+
+                    </div>
+
+
+
+                    <!-- RISK DETECTION -->
+
+                    <div class="preference-item">
+
+                        <div>
+
+                            <strong>
+                                Risk Detection
+                            </strong>
+
+                            <span>
+                                Highlight potential risks
+                                in validated ventures.
+                            </span>
+
+                        </div>
+
+
+                        <label class="toggle">
+
+                            <input
+                                type="checkbox"
+                                id="riskToggle"
+                                checked>
+
+                            <span class="toggle-slider"></span>
+
+                        </label>
+
+                    </div>
+
+
+
+                    <!-- MARKET SIGNALS -->
+
+                    <div class="preference-item">
+
+                        <div>
+
+                            <strong>
+                                Market Signals
+                            </strong>
+
+                            <span>
+                                Include market opportunities
+                                in intelligence reports.
+                            </span>
+
+                        </div>
+
+
+                        <label class="toggle">
+
+                            <input
+                                type="checkbox"
+                                id="marketToggle"
+                                checked>
+
+                            <span class="toggle-slider"></span>
+
+                        </label>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 WORKSPACE
+            ================================================== -->
+
+            <div class="panel settings-card">
+
+
+                <div class="settings-card-header">
+
+                    <div>
+
+                        <p class="panel-label">
+                            WORKSPACE
+                        </p>
+
+                        <h3>
+                            Workspace Information
+                        </h3>
+
+                    </div>
+
+
+                    <span class="settings-icon">
+                        ◇
+                    </span>
+
+                </div>
+
+
+                <div class="workspace-info-list">
+
+
+                    <div class="workspace-info-row">
+
+                        <span>
+                            Workspace
+                        </span>
+
+                        <strong>
+                            Lumiq Founder Workspace
+                        </strong>
+
+                    </div>
+
+
+                    <div class="workspace-info-row">
+
+                        <span>
+                            Intelligence Engine
+                        </span>
+
+                        <strong class="ready-text">
+                            Active
+                        </strong>
+
+                    </div>
+
+
+                    <div class="workspace-info-row">
+
+                        <span>
+                            Backend
+                        </span>
+
+                        <strong class="ready-text">
+                            Connected
+                        </strong>
+
+                    </div>
+
+
+                    <div class="workspace-info-row">
+
+                        <span>
+                            Account
+                        </span>
+
+                        <strong>
+                            Demo
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 DANGER ZONE
+            ================================================== -->
+
+            <div class="panel settings-card danger-card">
+
+
+                <div class="settings-card-header">
+
+                    <div>
+
+                        <p class="panel-label">
+                            ACCOUNT
+                        </p>
+
+                        <h3>
+                            Account Actions
+                        </h3>
+
+                    </div>
+
+
+                    <span class="settings-icon">
+                        !
+                    </span>
+
+                </div>
+
+
+                <p class="danger-description">
+
+                    These actions affect your current
+                    Lumiq workspace.
+
+                </p>
+
+
+                <button
+                    type="button"
+                    class="logout-button"
+                    id="logoutBtn">
+
+                    Log Out
+
+                </button>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+
+
+        /* =================================================
+           PROFILE
+        ================================================== */
+
+        const saveProfileBtn =
+            document.getElementById("saveProfileBtn");
+
+
+        const founderName =
+            document.getElementById("founderName");
+
+
+        saveProfileBtn.addEventListener(
+            "click",
+            function () {
+
+
+                const name =
+                    founderName.value.trim();
+
+
+                if (!name) {
+
+                    alert(
+                        "Please enter your name."
+                    );
+
+                    return;
+
+                }
+
+
+                localStorage.setItem(
+                    "lumiqFounderName",
+                    name
+                );
+
+
+                saveProfileBtn.textContent =
+                    "Saved ✓";
+
+
+                setTimeout(
+                    function () {
+
+                        saveProfileBtn.textContent =
+                            "Save Changes";
+
+                    },
+                    1800
+                );
+
+            }
+        );
+
+
+        /* =================================================
+           LOAD SAVED FOUNDER NAME
+        ================================================== */
+
+        const savedName =
+            localStorage.getItem(
+                "lumiqFounderName"
+            );
+
+
+        if (savedName) {
+
+            founderName.value =
+                savedName;
+
+        }
+
+
+
+        /* =================================================
+           LOGOUT
+        ================================================== */
+
+        document
+            .getElementById("logoutBtn")
+            .addEventListener(
+                "click",
+                function () {
+
+
+                    const confirmed =
+                        confirm(
+                            "Are you sure you want to log out?"
+                        );
+
+
+                    if (confirmed) {
+
+                        window.location.href =
+                            "login.html";
+
+                    }
+
+                }
+            );
+
+
+    </script>
+
+
+    <!-- =====================================================
+         THEME SYSTEM
+    ====================================================== -->
+
+    <script src="js/theme.js"></script>
+
+
+</body>
+
+</html>

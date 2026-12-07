@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lumiq | Insight Details</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/insight-details.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="dashboard-brand">
+                <div class="dashboard-logo">◉</div>
+                <span>Lumiq</span>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <p class="nav-section-title">WORKSPACE</p>
+
+                <a href="dashboard.html" class="sidebar-link">
+                    Overview
+                </a>
+
+                <a href="ventures.html" class="sidebar-link">
+                    My Ventures
+                </a>
+
+                <a href="venture.html" class="sidebar-link">
+                    New Venture
+                </a>
+
+                <p class="nav-section-title second">INTELLIGENCE</p>
+
+                <a href="reports.html" class="sidebar-link">
+                    Reports
+                </a>
+
+                <a href="insights.html" class="sidebar-link active">
+                    Insights
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <button id="themeToggle" class="theme-toggle" type="button">
+                    ☀️ <span>Light Mode</span>
+                </button>
+
+                <a href="settings.html" class="sidebar-link">
+                    Settings
+                </a>
+
+                <div class="user-mini">
+                    Founder Demo Account
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="dashboard-main">
+
+            <div class="insight-details-page">
+
+                <a href="insights.html" class="back-link">
+                    ← Back to Insights
+                </a>
+
+                <div class="insight-details-header">
+
+                    <p class="panel-label" id="insightCategory">
+                        INSIGHT
+                    </p>
+
+                    <h1 id="insightTitle">
+                        Loading Insight...
+                    </h1>
+
+                    <p id="insightSubtitle">
+                        Explore this strategic insight for your venture.
+                    </p>
+
+                    <span class="insight-card-tag" id="insightTag">
+                        INSIGHT
+                    </span>
+
+                </div>
+
+
+                <section class="panel insight-details-content">
+
+                    <h2>Understanding the Insight</h2>
+
+                    <p id="insightDescription"></p>
+
+                    <h2>Why This Matters</h2>
+
+                    <p id="insightImportance"></p>
+
+                    <h2>Recommended Actions</h2>
+
+                    <div id="insightActions"></div>
+
+                    <h2>Strategic Takeaway</h2>
+
+                    <p id="insightTakeaway"></p>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- SCRIPTS -->
+
+    <script src="js/theme.js"></script>
+    <script src="js/insight-details.js"></script>
+
+</body>
+</html>

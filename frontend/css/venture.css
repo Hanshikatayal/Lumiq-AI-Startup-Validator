@@ -1,0 +1,1705 @@
+/* =====================================================
+   LUMIQ VENTURE WORKSPACE
+===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+
+body.venture-page {
+
+    margin: 0;
+
+    min-height: 100vh;
+
+    background: #0d111c;
+
+    color: #ffffff;
+
+    font-family: "Inter", sans-serif;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.venture-header {
+
+    height: 76px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 48px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+
+    background: rgba(13,17,28,0.96);
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease;
+
+}
+
+
+/* BRAND */
+
+.venture-brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 21px;
+
+    font-weight: 600;
+
+}
+
+
+.venture-logo {
+
+    width: 34px;
+
+    height: 34px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    border-radius: 10px;
+
+    background: rgba(255,255,255,0.04);
+
+    font-size: 13px;
+
+}
+
+
+/* BREADCRUMB */
+
+.venture-breadcrumb {
+
+    margin-left: 45px;
+
+    font-size: 14px;
+
+    color: #ffffff;
+
+}
+
+
+.venture-breadcrumb span {
+
+    margin: 0 9px;
+
+    opacity: 0.4;
+
+}
+
+
+/* ACTIONS */
+
+.venture-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-left: auto;
+
+}
+
+
+/* =====================================================
+   THEME BUTTON
+===================================================== */
+
+.venture-actions .theme-toggle {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    height: 42px;
+
+    padding: 0 16px;
+
+    border: 1px solid rgba(255,255,255,0.10);
+
+    border-radius: 10px;
+
+    background: rgba(255,255,255,0.04);
+
+    color: #ffffff;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+
+}
+
+
+.venture-actions .theme-toggle:hover {
+
+    background: rgba(255,255,255,0.08);
+
+    border-color: rgba(170,181,255,0.25);
+
+    transform: translateY(-1px);
+
+}
+
+
+/* =====================================================
+   DASHBOARD BUTTON
+===================================================== */
+
+.back-dashboard {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    height: 42px;
+
+    padding: 0 16px;
+
+    white-space: nowrap;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    border: 1px solid rgba(255,255,255,0.10);
+
+    border-radius: 9px;
+
+    transition: 0.25s ease;
+
+}
+
+
+.back-dashboard:hover {
+
+    background: rgba(255,255,255,0.07);
+
+}
+
+
+/* =====================================================
+   MAIN
+===================================================== */
+
+.venture-main {
+
+    width: min(1050px, 90%);
+
+    margin: 0 auto;
+
+    padding: 75px 0 80px;
+
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.venture-intro {
+
+    max-width: 720px;
+
+    margin-bottom: 55px;
+
+}
+
+
+.venture-label {
+
+    margin: 0 0 15px;
+
+    font-size: 13px;
+
+    letter-spacing: 3px;
+
+    color: #a5b4fc;
+
+}
+
+
+.venture-intro h1 {
+
+    margin: 0 0 20px;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 48px;
+
+    line-height: 1.15;
+
+    font-weight: 500;
+
+}
+
+
+.venture-intro h1 span {
+
+    color: #a5b4fc;
+
+}
+
+
+.venture-description {
+
+    margin: 0;
+
+    max-width: 650px;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    color: #cbd5e1;
+
+}
+
+
+/* =====================================================
+   IDEA WORKSPACE
+===================================================== */
+
+.idea-workspace {
+
+    margin-bottom: 45px;
+
+}
+
+
+.idea-header {
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    margin-bottom: 18px;
+
+}
+
+
+.section-label {
+
+    margin: 0 0 7px;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    color: #94a3b8;
+
+}
+
+
+.idea-header h2,
+.preview-header h2 {
+
+    margin: 0;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 30px;
+
+    font-weight: 500;
+
+}
+
+
+.step-status {
+
+    font-size: 14px;
+
+    color: #94a3b8;
+
+}
+
+
+/* =====================================================
+   IDEA CARD
+===================================================== */
+
+.idea-card {
+
+    padding: 32px;
+
+    border: 1px solid rgba(255,255,255,0.10);
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.035);
+
+}
+
+
+.idea-card label {
+
+    display: block;
+
+    margin-bottom: 9px;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    color: #e2e8f0;
+
+}
+
+
+.idea-card input,
+.idea-card textarea {
+
+    width: 100%;
+
+    padding: 15px 16px;
+
+    margin-bottom: 25px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    border-radius: 11px;
+
+    outline: none;
+
+    background: rgba(0,0,0,0.20);
+
+    color: #ffffff;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 18px;
+
+    transition: 0.25s ease;
+
+}
+
+
+.idea-card input::placeholder,
+.idea-card textarea::placeholder {
+
+    color: rgba(255,255,255,0.45);
+
+}
+
+
+.idea-card input:focus,
+.idea-card textarea:focus {
+
+    border-color: rgba(165,180,252,0.50);
+
+    background: rgba(0,0,0,0.30);
+
+}
+
+
+.idea-card textarea {
+
+    resize: vertical;
+
+    min-height: 150px;
+
+    line-height: 1.6;
+
+}
+
+
+/* =====================================================
+   IDEA FOOTER
+===================================================== */
+
+.idea-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+}
+
+
+.idea-hint {
+
+    font-size: 14px;
+
+    color: #94a3b8;
+
+}
+
+
+.idea-hint span {
+
+    margin-right: 7px;
+
+    color: #a5b4fc;
+
+}
+
+
+/* =====================================================
+   ANALYZE BUTTON
+===================================================== */
+
+.analyze-btn {
+
+    padding: 14px 20px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background: #ffffff;
+
+    color: #08090d;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+
+}
+
+
+.analyze-btn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 30px rgba(255,255,255,0.12);
+
+}
+
+
+.analyze-btn span {
+
+    margin-left: 8px;
+
+}
+
+
+.btn-arrow {
+
+    font-size: 20px;
+
+}
+
+
+/* =====================================================
+   ANALYSIS PREVIEW
+===================================================== */
+
+.analysis-preview {
+
+    padding: 30px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.02);
+
+}
+
+
+.preview-header {
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    margin-bottom: 28px;
+
+}
+
+
+.ai-badge {
+
+    padding: 7px 10px;
+
+    border-radius: 20px;
+
+    border: 1px solid rgba(165,180,252,0.20);
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+    color: #a5b4fc;
+
+}
+
+
+/* =====================================================
+   ANALYSIS GRID
+===================================================== */
+
+.analysis-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 1px;
+
+    background: rgba(255,255,255,0.08);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+}
+
+
+.analysis-item {
+
+    display: flex;
+
+    gap: 15px;
+
+    padding: 22px;
+
+    background: #121827;
+
+}
+
+
+.analysis-icon {
+
+    width: 40px;
+
+    height: 40px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: rgba(165,180,252,0.08);
+
+    color: #a5b4fc;
+
+    font-size: 16px;
+
+}
+
+
+.analysis-item strong {
+
+    display: block;
+
+    margin-bottom: 6px;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    color: #ffffff;
+
+}
+
+
+.analysis-item p {
+
+    margin: 0;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    color: #94a3b8;
+
+}
+
+
+/* =====================================================
+   PRODUCT NOTE
+===================================================== */
+
+.product-note {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 28px;
+
+    padding: 20px 22px;
+
+    border-left: 2px solid #818cf8;
+
+    background: rgba(255,255,255,0.025);
+
+}
+
+
+.product-note > span {
+
+    font-size: 20px;
+
+    color: #a5b4fc;
+
+}
+
+
+.product-note strong {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    font-size: 16px;
+
+}
+
+
+.product-note p {
+
+    margin: 0;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    color: #94a3b8;
+
+}
+
+
+/* =====================================================
+   AI ANALYSIS OVERLAY
+===================================================== */
+
+.analysis-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: rgba(13,17,28,0.97);
+
+    backdrop-filter: blur(12px);
+
+}
+
+
+.analysis-overlay.show {
+
+    display: flex;
+
+}
+
+
+.analysis-screen {
+
+    width: min(520px, 90%);
+
+    text-align: center;
+
+}
+
+
+.analysis-symbol {
+
+    width: 62px;
+
+    height: 62px;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,0.20);
+
+    border-radius: 18px;
+
+    color: #a5b4fc;
+
+    font-size: 25px;
+
+    animation: lumiqPulse 1.8s infinite;
+
+}
+
+
+.analysis-label {
+
+    margin: 0 0 14px;
+
+    font-size: 12px;
+
+    letter-spacing: 3px;
+
+    color: #a5b4fc;
+
+}
+
+
+.analysis-screen h2 {
+
+    margin: 0 0 14px;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: clamp(28px, 4vw, 44px);
+
+    font-weight: 500;
+
+    line-height: 1.25;
+
+    white-space: nowrap;
+
+}
+
+
+#analysisVentureName {
+
+    display: inline;
+
+    white-space: nowrap;
+
+}
+
+
+.analysis-description {
+
+    margin: 0 auto 35px;
+
+    max-width: 450px;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    color: #94a3b8;
+
+}
+
+
+/* =====================================================
+   PROGRESS
+===================================================== */
+
+.analysis-progress {
+
+    width: 100%;
+
+    height: 5px;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background: rgba(255,255,255,0.12);
+
+}
+
+
+.analysis-progress-bar {
+
+    width: 0%;
+
+    height: 100%;
+
+    border-radius: 10px;
+
+    background: #a5b4fc;
+
+    transition: width 0.4s ease;
+
+}
+
+
+.analysis-percentage {
+
+    margin-top: 10px;
+
+    text-align: right;
+
+    font-size: 14px;
+
+    color: #cbd5e1;
+
+}
+
+
+/* =====================================================
+   ANALYSIS STEPS
+===================================================== */
+
+.analysis-steps {
+
+    margin-top: 35px;
+
+    display: grid;
+
+    gap: 12px;
+
+}
+
+
+.analysis-step {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 13px 15px;
+
+    border: 1px solid rgba(255,255,255,0.06);
+
+    border-radius: 10px;
+
+    text-align: left;
+
+    font-size: 16px;
+
+    color: #94a3b8;
+
+    opacity: 0.4;
+
+    transition: 0.4s ease;
+
+}
+
+
+.analysis-step span {
+
+    font-size: 12px;
+
+    color: #64748b;
+
+}
+
+
+.analysis-step.active {
+
+    opacity: 1;
+
+    border-color: rgba(165,180,252,0.25);
+
+    color: #ffffff;
+
+}
+
+
+.analysis-step.completed {
+
+    opacity: 0.75;
+
+    color: #a5b4fc;
+
+}
+
+
+/* =====================================================
+   ANIMATION
+===================================================== */
+
+@keyframes lumiqPulse {
+
+    0% {
+
+        transform: scale(1);
+
+        box-shadow:
+            0 0 0 rgba(165,180,252,0);
+
+    }
+
+    50% {
+
+        transform: scale(1.06);
+
+        box-shadow:
+            0 0 30px rgba(165,180,252,0.10);
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+        box-shadow:
+            0 0 0 rgba(165,180,252,0);
+
+    }
+
+}
+
+
+/* =====================================================
+   LIGHT MODE
+===================================================== */
+
+body.light-mode.venture-page {
+
+    background: #f4f7fb;
+
+    color: #172033;
+
+}
+
+
+/* HEADER */
+
+body.light-mode.venture-page .venture-header {
+
+    background: #ffffff;
+
+    border-bottom-color: #e2e8f0;
+
+}
+
+
+body.light-mode.venture-page .venture-brand {
+
+    color: #172033;
+
+}
+
+
+body.light-mode.venture-page .venture-breadcrumb {
+
+    color: #64748b;
+
+}
+
+
+body.light-mode.venture-page .venture-breadcrumb span {
+
+    color: #94a3b8;
+
+}
+
+
+/* THEME BUTTON */
+
+body.light-mode.venture-page .theme-toggle {
+
+    background: #ffffff;
+
+    color: #334155;
+
+    border-color: #cbd5e1;
+
+}
+
+
+body.light-mode.venture-page .theme-toggle:hover {
+
+    background: #f8fafc;
+
+}
+
+
+/* DASHBOARD BUTTON */
+
+body.light-mode.venture-page .back-dashboard {
+
+    background: #f8fafc;
+
+    color: #334155;
+
+    border-color: #e2e8f0;
+
+}
+
+
+body.light-mode.venture-page .back-dashboard:hover {
+
+    background: #eef2f7;
+
+}
+
+
+/* INTRO */
+
+body.light-mode.venture-page .venture-label {
+
+    color: #6366f1;
+
+}
+
+
+body.light-mode.venture-page .venture-intro h1 {
+
+    color: #172033;
+
+}
+
+
+body.light-mode.venture-page .venture-intro h1 span {
+
+    color: #6366f1;
+
+}
+
+
+body.light-mode.venture-page .venture-description {
+
+    color: #64748b;
+
+}
+
+
+/* LABELS */
+
+body.light-mode.venture-page .section-label {
+
+    color: #64748b;
+
+}
+
+
+body.light-mode.venture-page .idea-header h2,
+body.light-mode.venture-page .preview-header h2 {
+
+    color: #172033;
+
+}
+
+
+body.light-mode.venture-page .step-status {
+
+    color: #64748b;
+
+}
+
+
+/* IDEA CARD */
+
+body.light-mode.venture-page .idea-card {
+
+    background: #ffffff;
+
+    border-color: #e2e8f0;
+
+}
+
+
+body.light-mode.venture-page .idea-card label {
+
+    color: #334155;
+
+}
+
+
+body.light-mode.venture-page .idea-card input,
+body.light-mode.venture-page .idea-card textarea {
+
+    background: #f8fafc;
+
+    color: #172033;
+
+    border-color: #cbd5e1;
+
+}
+
+
+body.light-mode.venture-page .idea-card input:focus,
+body.light-mode.venture-page .idea-card textarea:focus {
+
+    background: #ffffff;
+
+    border-color: #8b7cf6;
+
+}
+
+
+body.light-mode.venture-page .idea-card input::placeholder,
+body.light-mode.venture-page .idea-card textarea::placeholder {
+
+    color: #94a3b8;
+
+}
+
+
+body.light-mode.venture-page .idea-hint {
+
+    color: #64748b;
+
+}
+
+
+/* ANALYSIS PREVIEW */
+
+body.light-mode.venture-page .analysis-preview {
+
+    background: #ffffff;
+
+    border-color: #e2e8f0;
+
+}
+
+
+body.light-mode.venture-page .ai-badge {
+
+    background: #f1f5f9;
+
+    color: #6366f1;
+
+    border-color: #e2e8f0;
+
+}
+
+
+body.light-mode.venture-page .analysis-grid {
+
+    background: #e2e8f0;
+
+    border-color: #e2e8f0;
+
+}
+
+
+body.light-mode.venture-page .analysis-item {
+
+    background: #f8fafc;
+
+}
+
+
+body.light-mode.venture-page .analysis-icon {
+
+    background: rgba(99,102,241,0.08);
+
+    color: #6366f1;
+
+}
+
+
+body.light-mode.venture-page .analysis-item strong {
+
+    color: #172033;
+
+}
+
+
+body.light-mode.venture-page .analysis-item p {
+
+    color: #64748b;
+
+}
+
+
+/* PRODUCT NOTE */
+
+body.light-mode.venture-page .product-note {
+
+    background: #ffffff;
+
+    border-left-color: #6366f1;
+
+}
+
+
+body.light-mode.venture-page .product-note > span {
+
+    color: #6366f1;
+
+}
+
+
+body.light-mode.venture-page .product-note strong {
+
+    color: #172033;
+
+}
+
+
+body.light-mode.venture-page .product-note p {
+
+    color: #64748b;
+
+}
+
+
+/* =====================================================
+   LIGHT MODE — ANALYSIS OVERLAY
+===================================================== */
+
+body.light-mode.venture-page .analysis-overlay {
+
+    background: rgba(244,247,251,0.98);
+
+}
+
+
+body.light-mode.venture-page .analysis-screen {
+
+    color: #172033;
+
+}
+
+
+body.light-mode.venture-page .analysis-symbol {
+
+    border-color: #cbd5e1;
+
+    color: #6366f1;
+
+}
+
+
+body.light-mode.venture-page .analysis-label {
+
+    color: #6366f1;
+
+}
+
+
+body.light-mode.venture-page .analysis-description {
+
+    color: #64748b;
+
+}
+
+
+body.light-mode.venture-page .analysis-progress {
+
+    background: #e2e8f0;
+
+}
+
+
+body.light-mode.venture-page .analysis-progress-bar {
+
+    background: #6366f1;
+
+}
+
+
+body.light-mode.venture-page .analysis-percentage {
+
+    color: #64748b;
+
+}
+
+
+body.light-mode.venture-page .analysis-step {
+
+    border-color: #e2e8f0;
+
+    color: #64748b;
+
+}
+
+
+body.light-mode.venture-page .analysis-step.active {
+
+    border-color: #c7d2fe;
+
+    color: #172033;
+
+}
+
+
+body.light-mode.venture-page .analysis-step.completed {
+
+    color: #6366f1;
+
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .venture-header {
+
+        height: auto;
+
+        min-height: 76px;
+
+        padding: 16px 20px;
+
+        gap: 12px;
+
+    }
+
+
+    .venture-breadcrumb {
+
+        display: none;
+
+    }
+
+
+    .venture-actions {
+
+        gap: 7px;
+
+    }
+
+
+    .venture-actions .theme-toggle span {
+
+        display: none;
+
+    }
+
+
+    .venture-actions .theme-toggle {
+
+        width: 42px;
+
+        padding: 0;
+
+    }
+
+
+    .back-dashboard {
+
+        padding: 0 12px;
+
+        font-size: 13px;
+
+    }
+
+
+    .venture-main {
+
+        width: 92%;
+
+        padding-top: 50px;
+
+    }
+
+
+    .venture-intro h1 {
+
+        font-size: 36px;
+
+    }
+
+
+    .venture-description {
+
+        font-size: 16px;
+
+    }
+
+
+    .idea-header {
+
+        align-items: flex-start;
+
+    }
+
+
+    .idea-header h2,
+    .preview-header h2 {
+
+        font-size: 25px;
+
+    }
+
+
+    .idea-card {
+
+        padding: 22px;
+
+    }
+
+
+    .analysis-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .idea-footer {
+
+        align-items: stretch;
+
+        flex-direction: column;
+
+    }
+
+
+    .analyze-btn {
+
+        width: 100%;
+
+    }
+
+
+    .preview-header {
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+        flex-direction: column;
+
+    }
+
+
+    .analysis-screen h2 {
+
+        white-space: normal;
+
+        font-size: 27px;
+
+    }
+
+
+    #analysisVentureName {
+
+        white-space: normal;
+
+        overflow-wrap: anywhere;
+
+    }
+
+
+    .analysis-description {
+
+        font-size: 15px;
+
+    }
+
+
+    .analysis-step {
+
+        font-size: 14px;
+
+    }
+
+}
+/* =====================================================
+   INPUT VALIDATION MESSAGE
+===================================================== */
+
+.validation-message {
+    margin-top: 14px;
+    padding: 12px 15px;
+
+    border-radius: 10px;
+
+    border: 1px solid rgba(239, 68, 68, 0.22);
+
+    background: rgba(239, 68, 68, 0.08);
+
+    color: #fca5a5;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    animation: validationAppear 0.25s ease;
+}
+
+
+@keyframes validationAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* =====================================================
+   ANALYSIS MODE SELECTION
+===================================================== */
+
+.analysis-mode {
+    margin-top: 12px;
+    margin-bottom: 28px;
+}
+
+.analysis-mode-heading {
+    margin: 0 0 16px;
+    font-size: 19px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.idea-card .analysis-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+    padding: 20px;
+    margin-bottom: 14px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 14px;
+
+    background: rgba(255,255,255,0.025);
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.idea-card .analysis-option:hover {
+    border-color: rgba(165,180,252,0.45);
+    background: rgba(165,180,252,0.06);
+}
+
+.analysis-radio {
+    width: 20px !important;
+    height: 20px;
+
+    flex-shrink: 0;
+
+    margin: 3px 0 0 !important;
+
+    accent-color: #a5b4fc;
+    cursor: pointer;
+}
+
+.analysis-option-content {
+    flex: 1;
+}
+
+.analysis-option-content strong {
+    display: block;
+    margin-bottom: 8px;
+
+    font-size: 17px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.analysis-option-content p {
+    margin: 0 0 10px;
+
+    font-size: 14px;
+    line-height: 1.7;
+    color: #cbd5e1;
+}
+
+.analysis-option-note {
+    font-size: 12px;
+    color: #a5b4fc;
+}
+
+/* SELECTED OPTION */
+
+.analysis-option:has(.analysis-radio:checked) {
+    border-color: #8b83f6;
+    background: rgba(139,131,246,0.10);
+    box-shadow: 0 0 0 1px rgba(139,131,246,0.15);
+}
+
+/* LIGHT MODE */
+
+body.light-mode.venture-page .analysis-mode-heading {
+    color: #172033;
+}
+
+body.light-mode.venture-page .idea-card .analysis-option {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+}
+
+body.light-mode.venture-page .idea-card .analysis-option:hover {
+    border-color: #a5a0f5;
+    background: #f1f0ff;
+}
+
+body.light-mode.venture-page .analysis-option:has(.analysis-radio:checked) {
+    border-color: #7770e8;
+    background: #f1f0ff;
+}
+
+body.light-mode.venture-page .analysis-option-content strong {
+    color: #172033;
+}
+
+body.light-mode.venture-page .analysis-option-content p {
+    color: #475569;
+}
+
+body.light-mode.venture-page .analysis-option-note {
+    color: #6366f1;
+}
