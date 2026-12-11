@@ -929,10 +929,27 @@ row.addEventListener("keydown", function (event) {
                         `;
 
 
-                        container.appendChild(
-                            row
-                        );
+                        const downloadButton =
+    document.createElement("button");
 
+downloadButton.textContent = "Download PDF";
+
+downloadButton.type = "button";
+
+downloadButton.className = "insight-btn";
+
+downloadButton.addEventListener("click", function (event) {
+
+    event.stopPropagation();
+
+    window.location.href =
+        `http://127.0.0.1:8000/api/venture/${venture.id}/pdf`;
+
+});
+
+row.appendChild(downloadButton);
+
+container.appendChild(row);
 
                     }
                 );
