@@ -488,13 +488,11 @@
                         Fetching the latest recommendation from Lumiq AI.
                     </p>
 
-                    <button
-                        class="insight-btn"
-                        type="button">
+                  <a href="insights.html" class="insight-btn">
 
-                        Explore Insight →
+    Explore Insight →
 
-                    </button>
+</a>
 
                 </div>
 
@@ -972,24 +970,10 @@ row.setAttribute("role", "link");
 row.setAttribute("tabindex", "0");
 
 row.addEventListener("click", function () {
-
-    window.location.href =
-        `venture_details.html?id=${venture.id}`;
-
+    window.location.href = "venture_details.html?id=" + venture.id;
 });
 
-row.addEventListener("keydown", function (event) {
 
-    if (event.key === "Enter" || event.key === " ") {
-
-        event.preventDefault();
-
-        window.location.href =
-            `venture_details.html?id=${venture.id}`;
-
-    }
-
-});
 
                     entry.appendChild(row);
 
