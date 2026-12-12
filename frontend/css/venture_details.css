@@ -109,3 +109,341 @@ body.light-mode .venture-details-stats .stat-card {
 body.light-mode .venture-details-stats .stat-card span {
     color: #64748b;
 }
+
+/* =====================================================
+   LUMIQ — STRUCTURED INTELLIGENCE REPORT
+===================================================== */
+
+.analysis-report-content {
+    padding: 25px 10px 10px;
+}
+
+/* REPORT SECTIONS */
+
+.analysis-report-section {
+    padding: 24px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(170, 181, 255, 0.14);
+    border-radius: 16px;
+    background: rgba(170, 181, 255, 0.035);
+}
+
+.analysis-report-section > h3 {
+    color: #aab5ff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(170, 181, 255, 0.13);
+}
+
+/* REPORT TEXT */
+
+.analysis-report-section p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 8px 0 14px;
+    white-space: pre-wrap;
+}
+
+/* NESTED FIELDS */
+
+.report-data-field {
+    padding: 14px 16px;
+    margin: 12px 0;
+    border-radius: 11px;
+    background: rgba(170, 181, 255, 0.045);
+}
+
+.report-data-field h4 {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 8px;
+}
+
+/* LISTS */
+
+.report-data-list {
+    padding-left: 22px;
+    margin: 12px 0;
+}
+
+.report-data-list li {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.9;
+    padding-left: 5px;
+    margin-bottom: 9px;
+}
+
+.report-data-list li::marker {
+    color: #aab5ff;
+}
+
+/* EXPANDABLE VERSION CARD */
+
+.analysis-version-card {
+    margin-bottom: 22px;
+    padding: 20px;
+    border: 1px solid rgba(170, 181, 255, 0.16);
+    border-radius: 18px;
+    background: rgba(170, 181, 255, 0.035);
+}
+
+.analysis-version-card summary {
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.analysis-version-card summary:hover {
+    color: #aab5ff;
+}
+
+/* LIGHT MODE */
+
+body.light-mode .analysis-version-card {
+    background: rgba(79, 70, 229, 0.025);
+    border-color: rgba(79, 70, 229, 0.14);
+}
+
+body.light-mode .analysis-version-card summary {
+    color: #172033;
+}
+
+body.light-mode .analysis-version-card summary:hover {
+    color: #4f46e5;
+}
+
+body.light-mode .analysis-report-section {
+    background: rgba(79, 70, 229, 0.025);
+    border-color: rgba(79, 70, 229, 0.12);
+}
+
+body.light-mode .analysis-report-section > h3 {
+    color: #4f46e5;
+    border-bottom-color: rgba(79, 70, 229, 0.13);
+}
+
+body.light-mode .analysis-report-section p,
+body.light-mode .report-data-list li {
+    color: #475569;
+}
+
+body.light-mode .report-data-field {
+    background: rgba(79, 70, 229, 0.035);
+}
+
+body.light-mode .report-data-field h4 {
+    color: #172033;
+}
+
+body.light-mode .report-data-list li::marker {
+    color: #4f46e5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .analysis-version-card {
+        padding: 14px;
+    }
+
+    .analysis-report-content {
+        padding: 18px 0 5px;
+    }
+
+    .analysis-report-section {
+        padding: 17px;
+    }
+
+    .analysis-report-section > h3 {
+        font-size: 16px;
+    }
+
+}
+
+/* =====================================================
+   LUMIQ — MVP BLUEPRINT
+===================================================== */
+
+.mvp-blueprint-section {
+    margin-top: 55px;
+    padding: 30px;
+    border: 1px solid rgba(170, 181, 255, 0.16);
+    border-radius: 20px;
+    background: rgba(170, 181, 255, 0.035);
+}
+
+.mvp-blueprint-section h2 {
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.mvp-blueprint-section > p {
+    color: #aeb5ca;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.generate-mvp-btn {
+    padding: 13px 23px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(120deg, #737cff, #a78bfa);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.generate-mvp-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(115, 124, 255, 0.25);
+}
+
+.generate-mvp-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+#mvpResult {
+    margin-top: 30px;
+}
+
+.mvp-result-section {
+    padding: 23px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(170, 181, 255, 0.13);
+    border-radius: 15px;
+    background: rgba(170, 181, 255, 0.035);
+}
+
+.mvp-result-section h3,
+.mvp-recommendation h3 {
+    color: #aab5ff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    margin: 0 0 15px;
+}
+
+.mvp-result-section p,
+.mvp-recommendation p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.mvp-list {
+    padding-left: 22px;
+}
+
+.mvp-list li {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 9px;
+}
+
+.mvp-list li::marker {
+    color: #aab5ff;
+}
+
+.mvp-feature-card,
+.mvp-phase-card {
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 12px;
+    background: rgba(170, 181, 255, 0.05);
+}
+
+.mvp-feature-card h4,
+.mvp-phase-card h4 {
+    color: #ffffff;
+    font-size: 15px;
+    margin: 0 0 9px;
+}
+
+.mvp-priority,
+.mvp-phase-label {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 11px;
+    border-radius: 20px;
+    background: rgba(170, 181, 255, 0.12);
+    color: #b8c0ff;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.mvp-recommendation {
+    padding: 24px;
+    margin-top: 20px;
+    border: 1px solid rgba(167, 139, 250, 0.3);
+    border-radius: 15px;
+    background: rgba(167, 139, 250, 0.07);
+}
+
+/* LIGHT MODE */
+
+body.light-mode .mvp-blueprint-section h2,
+body.light-mode .mvp-feature-card h4,
+body.light-mode .mvp-phase-card h4 {
+    color: #172033;
+}
+
+body.light-mode .mvp-blueprint-section > p,
+body.light-mode .mvp-result-section p,
+body.light-mode .mvp-recommendation p,
+body.light-mode .mvp-list li {
+    color: #475569;
+}
+
+body.light-mode .mvp-result-section,
+body.light-mode .mvp-feature-card,
+body.light-mode .mvp-phase-card {
+    background: rgba(79, 70, 229, 0.035);
+    border-color: rgba(79, 70, 229, 0.12);
+}
+
+body.light-mode .mvp-result-section h3,
+body.light-mode .mvp-recommendation h3 {
+    color: #4f46e5;
+}
+
+body.light-mode .mvp-priority,
+body.light-mode .mvp-phase-label {
+    color: #4f46e5;
+    background: rgba(79, 70, 229, 0.09);
+}
+
+body.light-mode .mvp-recommendation {
+    background: rgba(79, 70, 229, 0.045);
+    border-color: rgba(79, 70, 229, 0.2);
+}
+
+@media (max-width: 650px) {
+    .mvp-blueprint-section {
+        padding: 20px;
+    }
+
+    .mvp-result-section {
+        padding: 17px;
+    }
+
+    .mvp-blueprint-section h2 {
+        font-size: 22px;
+    }
+}
